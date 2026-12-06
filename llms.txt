@@ -1,11 +1,27 @@
 # Manic Medic
 
-> CPD templates for paramedics in New Zealand, Australia, the UK and the USA, written by Colin Bamforth, a paramedic with nearly 40 years on the road.
+> Medical news from around the world, summarised plainly with every source linked. Run by Colin Bamforth, a paramedic with nearly 40 years on the road.
 
-## Key pages
+## Latest stories
 
-- [Home](https://manicmedic.com/): the CPD portfolio pack, a free reflection template, and an overview of CPD requirements for each country.
+- [WHO updates Ebola recommendations as the Bundibugyo outbreak continues in DR Congo](https://manicmedic.com/news/who-updates-ebola-recommendations-bundibugyo-drc/): WHO has updated its Ebola response recommendations for the Bundibugyo outbreak in DR Congo, calling for faster trials and better security for responders.
+- [Who is responsible when clinical AI gets it wrong? The AMA sets out its position](https://manicmedic.com/news/ama-clinical-ai-liability-who-is-responsible/): The American Medical Association says liability for clinical AI errors should follow who has control: physicians, developers and the organisations that deploy it.
+- [Stanford's 2026 AI Index: medical AI is growing fast, but clinical impact is less certain](https://manicmedic.com/news/stanford-ai-index-2026-medicine-chapter/): The 2026 AI Index medicine chapter: 258 FDA AI device authorisations in 2025, AI Overviews on most health searches, and a gap between model scores and clinical impact.
+- [Prehospital research roundup: airway skills, ultrasound and shared priorities](https://manicmedic.com/news/prehospital-research-roundup-airway-ultrasound-priorities/): Recent paramedic and EMS research: what shapes airway performance, barriers to prehospital ultrasound, and an international effort to agree research priorities.
+- [FDA decisions to watch in December 2026](https://manicmedic.com/news/fda-decisions-to-watch-december-2026/): Drug decisions the FDA is expected to make in December 2026, including CagriSema, a first Orencia biosimilar and imlifidase on 19 December.
 
-## Books
+## Topics
 
-- Shift-Worker Stress Workbook: for shift workers in emergency services, construction, mining, offshore and transport. Link to the book page to be added on publication.
+- [AI in medicine](https://manicmedic.com/category/ai-in-medicine/): How artificial intelligence is being used, tested and regulated in healthcare.
+- [Global health](https://manicmedic.com/category/global-health/): Outbreaks, guidelines and public health news from around the world.
+- [Prehospital & emergency](https://manicmedic.com/category/prehospital/): Paramedic, ambulance and emergency care research and news.
+- [Drugs & devices](https://manicmedic.com/category/drugs-devices/): Regulatory decisions, approvals and new treatments.
+
+## Other pages
+
+- [CPD templates](https://manicmedic.com/cpd/): record-keeping templates for paramedics in New Zealand, Australia, the UK and the USA.
+- [About](https://manicmedic.com/about/): who runs the site and how stories are written.
+
+## Note
+
+Manic Medic summarises published news and research for general information. It is not medical advice and does not replace clinical judgement, local protocols or advice from a health professional. Always check the original sources.

@@ -1,0 +1,30 @@
+{
+  "slug": "prehospital-research-roundup-airway-ultrasound-priorities",
+  "rank": 4,
+  "date": "2026-12-06",
+  "category": "prehospital",
+  "title": "Prehospital research roundup: airway skills, ultrasound and shared priorities",
+  "seo_title": "Paramedic research roundup: airway, ultrasound, priorities",
+  "description": "Recent paramedic and EMS research: what shapes airway performance, barriers to prehospital ultrasound, and an international effort to agree research priorities.",
+  "standfirst": "Four recent pieces of prehospital research and commentary: what shapes paramedic airway performance, why prehospital ultrasound is still uncommon, an international attempt to agree research priorities, and a list of 2026 papers from Ambulance Victoria.",
+  "points": [
+    "A qualitative study identifies influences on paramedic intubation performance, including declining clinical exposure and organisational leadership.",
+    "Prehospital ultrasound is expanding in the United States, but only a small share of EMS systems use it. Cost and training are named barriers.",
+    "Researchers have used a three-phase Delphi-based process to build an international consensus on paramedicine and EMS research priorities.",
+    "Ambulance Victoria's 2026 publications include work on ambulance offload delays, community first responders in paediatric cardiac arrest and a prehospital score for acute heart failure."
+  ],
+  "body": [
+    "Airway performance (JEMS, 24 July 2026): a qualitative study examined what influences how well paramedics perform endotracheal intubation, and found that declining clinical exposure and organisational leadership both play a part. The practical reading for services is that skill depends on how often it is used and on how the organisation supports it.",
+    "Prehospital ultrasound (JEMS, 14 May 2026): the article reports that use is expanding in the United States but that only a small percentage of EMS systems have adopted it, with cost and training among the barriers.",
+    "Research priorities (Tanaka, Tavares, Williams and Olaussen): the authors note that prehospital care is growing in scope and complexity while research agendas remain disjointed and often national. Their three-phase mixed-methods study began with an open-ended Delphi survey of international stakeholders to generate and then validate shared priorities.",
+    "Ambulance Victoria (2026 publications list): titles include a systematic review of ambulance offload delays and patient outcomes, a paper on the psychological cost to community first responders of being dispatched to children in cardiac arrest, and the RAPID-CHF prehospital decision-support score for acute heart failure. Only titles were read, so no findings are reported here."
+  ],
+  "matters": "Much of what changes paramedic practice starts as a paper like these. Keeping an eye on them is also useful material for a CPD reflection.",
+  "note": "Based on article headlines and summaries, a journal abstract and a publications list. The full papers were not reviewed, so findings are limited to what those summaries state.",
+  "sources": [
+    {"title": "Why Paramedic Airway Performance Varies: What EMS Leaders Can Learn from a Qualitative Study", "publisher": "JEMS, 24 July 2026", "url": "https://www.jems.com/patient-care/why-paramedic-airway-performance-varies/"},
+    {"title": "Exploring the Barriers to Implementing Prehospital Ultrasound", "publisher": "JEMS, 14 May 2026", "url": "https://www.jems.com/patient-care/exploring-the-barriers-to-implementing-prehospital-ultrasound/"},
+    {"title": "Internationally Informed Consensus on Research Priorities in Paramedicine and Emergency Medical Services (EMS)", "publisher": "Nuffield Department of Primary Care Health Sciences, University of Oxford", "url": "https://www.phc.ox.ac.uk/team/georgette-eaton/publication_modal/2435132"},
+    {"title": "2026 Peer reviewed research publications", "publisher": "Ambulance Victoria", "url": "https://www.ambulance.vic.gov.au/peer-reviewed-research-publications/2026-peer-reviewed-research-publications"}
+  ]
+}
