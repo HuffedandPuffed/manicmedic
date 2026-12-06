@@ -14,6 +14,16 @@
 - [Stanford's 2026 AI Index: medical AI is growing fast, but clinical impact is less certain](https://manicmedic.com/news/stanford-ai-index-2026-medicine-chapter/): The 2026 AI Index medicine chapter: 258 FDA AI device authorisations in 2025, AI summaries on most health searches, and a gap before clinical impact.
 - [Prehospital research roundup: airway skills, ultrasound and shared priorities](https://manicmedic.com/news/prehospital-research-roundup-airway-ultrasound-priorities/): Recent paramedic and EMS research: what shapes airway performance, barriers to prehospital ultrasound and an effort to agree international research priorities.
 - [FDA decisions to watch in December 2026](https://manicmedic.com/news/fda-decisions-to-watch-december-2026/): Drug decisions the FDA is expected to make in December 2026, including CagriSema, a first Orencia biosimilar and imlifidase on 19 December.
+- [Planned birth at term cut pre-eclampsia in high-risk women, a UK trial finds](https://manicmedic.com/news/planned-birth-term-pre-eclampsia-prevent-pe/): The PREVENT-PE trial of over 8,000 women found planned term birth reduced pre-eclampsia in those at high risk, without more emergency Caesareans.
+- [Around 15 million babies a year are born preterm, and WHO wants care to continue after discharge](https://manicmedic.com/news/preterm-babies-kangaroo-care-follow-up-care/): About 1 in 10 babies is born preterm. WHO says most preterm deaths are preventable and wants kangaroo mother care and follow-up as standard.
+- [Endometriosis is still barely on national health agendas, two Lancet reviews find](https://manicmedic.com/news/endometriosis-care-global-inequities-lancet-reviews/): Two Lancet reviews found stark global inequities in how endometriosis is recognised and treated, with only 12 countries having a national strategy.
+- [One in four adolescents worldwide had no active day in the past week](https://manicmedic.com/news/adolescent-physical-activity-lancet-global-health/): New WHO estimates show one in four adolescents reported no day with 60 minutes of physical activity, with little progress in 15 years.
+- [Australia's dementia care reforms: about 460,000 people affected and new guidelines due](https://manicmedic.com/news/dementia-care-aged-care-australia-2026/): About 460,000 Australians live with dementia. A July 2026 government update lists aged care reforms, and updated guidelines are expected late 2026.
+- [Unmet palliative care need: 170,000 people in England a year, and most of the world's children in need](https://manicmedic.com/news/palliative-care-unmet-need-england-children-global/): About 170,000 people a year in England die without basic end-of-life care, and 96% of children in need worldwide live in poorer countries.
+- [Physiotherapy gave a small edge over CBT for chronic low back pain in the OPTIMIZE trial](https://manicmedic.com/news/physiotherapy-vs-cbt-chronic-back-pain-optimize/): In a 749-person trial, physical therapy slightly improved function more than CBT for chronic low back pain, while pain relief did not differ significantly.
+- [The global nursing shortage is shrinking, but unevenly, WHO's report finds](https://manicmedic.com/news/global-nursing-workforce-shortage-who-report/): WHO says the global nursing shortage fell from 6.2 million to 5.8 million between 2020 and 2023, with big gaps between countries.
+- [AI-supported mammography held up in a 105,000-woman trial, and sonographer shortages persist](https://manicmedic.com/news/ai-supported-mammography-masai-trial-radiology/): The MASAI trial of 105,915 women found AI-supported mammography non-inferior for interval cancers. Sonographer shortages persist.
+- [WHO's new dental caries guideline backs mercury-free, less invasive care](https://manicmedic.com/news/who-dental-caries-guideline-mercury-free-2026/): WHO's March 2026 guideline recommends mercury-free, minimally invasive approaches to prevent and manage dental caries.
 
 ## Topics
 
@@ -25,6 +35,16 @@
 - [Health systems & policy](https://manicmedic.com/category/health-systems/): Hospitals, workforce, funding and the way care is organised.
 - [Prehospital & emergency](https://manicmedic.com/category/prehospital/): Paramedic, ambulance and emergency care research and news.
 - [Drugs & devices](https://manicmedic.com/category/drugs-devices/): Regulatory decisions, approvals and new treatments.
+- [Pregnancy & obstetrics](https://manicmedic.com/category/pregnancy-obstetrics/): Antenatal care, pre-eclampsia, birth, midwifery and maternal health research and policy.
+- [Newborn & neonatal](https://manicmedic.com/category/newborn/): Preterm birth, neonatal intensive care, kangaroo mother care and the first month of life.
+- [Women's health & gynaecology](https://manicmedic.com/category/womens-health/): Gynaecology, endometriosis, menopause, fertility and screening.
+- [Children & adolescents](https://manicmedic.com/category/child-adolescent/): Paediatrics, child development, school-age and teenage health.
+- [Ageing & aged care](https://manicmedic.com/category/ageing/): Older people's health, dementia, falls, geriatrics and aged care services.
+- [Palliative & end of life](https://manicmedic.com/category/palliative/): Palliative care, hospice, symptom relief and end-of-life care at every age.
+- [Allied health](https://manicmedic.com/category/allied-health/): Physiotherapy, occupational therapy, speech pathology, podiatry, dietetics, chiropractic and rehabilitation.
+- [Nursing & midwifery](https://manicmedic.com/category/nursing/): Nurses, midwives, workforce, education and practice.
+- [Medical imaging](https://manicmedic.com/category/imaging/): Radiology, sonography and ultrasound, radiography, nuclear medicine and AI in imaging.
+- [Dentistry & oral health](https://manicmedic.com/category/dentistry/): Dentists, dental hygiene, oral disease, public oral health and dental policy.
 
 ## Other pages
 

@@ -1,0 +1,53 @@
+{
+  "slug": "preterm-babies-kangaroo-care-follow-up-care",
+  "rank": 12,
+  "date": "2026-12-06",
+  "category": "newborn",
+  "title": "Around 15 million babies a year are born preterm, and WHO wants care to continue after discharge",
+  "seo_title": "Preterm babies: WHO on kangaroo care and follow-up",
+  "description": "About 1 in 10 babies is born preterm. WHO says most preterm deaths are preventable and wants kangaroo mother care and follow-up as standard.",
+  "standfirst": "On World Prematurity Day 2026 WHO and partners called for follow-up care after hospital discharge for preterm babies. WHO also continues to push kangaroo mother care as routine care for preterm and low birthweight babies.",
+  "points": [
+    "Around 15 million babies, or 1 in 10 births, are born preterm each year.",
+    "WHO says a package of newborn care, including continuous skin-to-skin contact, breathing support, breastfeeding and infection control, could prevent three-quarters of preterm deaths.",
+    "A Lancet clinical practice guide states preterm complications cause an estimated 36% of neonatal deaths and 18% of deaths under five worldwide.",
+    "The 2026 World Prematurity Day theme was follow-up care to protect babies' futures.",
+    "In the WHO Eastern Mediterranean Region prematurity is the leading cause of neonatal death."
+  ],
+  "body": [
+    "Kangaroo mother care means a baby is held skin to skin on a parent's chest for long periods. WHO launched a clinical practice guide for it in late 2025, and the Lancet guide says it should become the standard of care for all preterm and low birthweight newborns.",
+    "The 2026 message moves beyond the intensive care unit. WHO and PAHO stress that survival is only the start: discharge should come with a structured interview on home care, warning signs, screening and follow-up, and with support for families.",
+    "WHO regional material also warns that cuts to development assistance are already affecting maternal and newborn services."
+  ],
+  "matters": "Neonatal intensive care has improved survival, but outcomes after discharge depend on follow-up that many health systems do not fund.",
+  "note": "Summarised from WHO, PAHO and Lancet summary pages. The Lancet guide itself and the WHO guidelines were not read in full.",
+  "sources": [
+    {
+      "title": "World Prematurity Day 2026",
+      "publisher": "PAHO",
+      "url": "https://www.paho.org/en/campaigns/world-prematurity-day-2026"
+    },
+    {
+      "title": "World Prematurity Day 2025: key messages",
+      "publisher": "WHO",
+      "url": "https://www.who.int/campaigns/world-prematurity-day/2025/key-messages"
+    },
+    {
+      "title": "A clinical practice guide to transform care and save newborn lives with kangaroo mother care",
+      "publisher": "The Lancet, via HIFA",
+      "url": "https://hifa.org/node/96856833"
+    },
+    {
+      "title": "World Prematurity Day 2025: give preterm babies a strong start",
+      "publisher": "WHO Eastern Mediterranean",
+      "url": "https://www.emro.who.int/media/news/world-prematurity-day-2025-give-preterm-babies-a-strong-start-for-a-hopeful-future.html"
+    }
+  ],
+  "tags": [
+    "neonatal",
+    "preterm birth",
+    "NICU",
+    "kangaroo mother care",
+    "paediatrics"
+  ]
+}

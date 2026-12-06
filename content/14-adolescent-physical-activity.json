@@ -1,0 +1,41 @@
+{
+  "slug": "adolescent-physical-activity-lancet-global-health",
+  "rank": 14,
+  "date": "2026-12-06",
+  "category": "child-adolescent",
+  "title": "One in four adolescents worldwide had no active day in the past week",
+  "seo_title": "Adolescent physical activity: new WHO estimates",
+  "description": "New WHO estimates show one in four adolescents reported no day with 60 minutes of physical activity, with little progress in 15 years.",
+  "standfirst": "A Lancet Global Health analysis of surveys from 140 countries found one in four adolescents did not reach 60 minutes of physical activity on any day in the previous week, and little progress over 15 years.",
+  "points": [
+    "The study drew on 389 population-based surveys from 140 countries and territories.",
+    "More than 3.2 million adolescents were included.",
+    "One in four reported no day with at least 60 minutes of physical activity in the previous week.",
+    "WHO says there has been little progress over the past 15 years.",
+    "Activity is linked to fewer anxiety and depression symptoms and better attention and memory."
+  ],
+  "body": [
+    "The estimates were announced on 9 November 2026 by WHO and PAHO and published in The Lancet Global Health. They give comparable figures by age, sex, country and region.",
+    "In Europe, a joint WHO and UNICEF strategy for 2026 to 2030, adopted by all 53 Member States, says one in four children under 18 has a mental health concern and one in four primary school children lives with overweight or obesity."
+  ],
+  "matters": "Habits formed in adolescence carry into adult life. The figures give governments a baseline for safer, more accessible opportunities for young people to be active.",
+  "note": "Summarised from a PAHO release and WHO Europe strategy page. The Lancet paper was not read.",
+  "sources": [
+    {
+      "title": "One in four adolescents worldwide reported no active days in the previous week",
+      "publisher": "PAHO/WHO, 9 November 2026",
+      "url": "https://www.paho.org/en/news/9-11-2026-one-four-adolescents-worldwide-reported-no-active-days-previous-week"
+    },
+    {
+      "title": "A healthy start for a healthy life: child and adolescent health and well-being strategy 2026-2030",
+      "publisher": "WHO Europe",
+      "url": "https://www.who.int/europe/teams/policy-and-governance-for-health-through-the-life-course/child-and-adolescent-health-and-well-being-strategy--2026-2030"
+    }
+  ],
+  "tags": [
+    "paediatrics",
+    "adolescent health",
+    "physical activity",
+    "child health"
+  ]
+}

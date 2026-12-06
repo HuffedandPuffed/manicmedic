@@ -1,0 +1,59 @@
+{
+  "slug": "ai-supported-mammography-masai-trial-radiology",
+  "rank": 19,
+  "date": "2026-12-06",
+  "category": "imaging",
+  "title": "AI-supported mammography held up in a 105,000-woman trial, and sonographer shortages persist",
+  "seo_title": "AI mammography screening: MASAI trial and radiology",
+  "description": "The MASAI trial of 105,915 women found AI-supported mammography non-inferior for interval cancers. Sonographer shortages persist.",
+  "standfirst": "Results from the Swedish MASAI trial in The Lancet found AI-supported mammography screening was non-inferior to standard double reading for interval cancers. A separate US study found an AI workflow helped generalist radiologists match breast specialists.",
+  "points": [
+    "MASAI randomised 105,915 women: 53,043 to AI-supported screening and 52,872 to standard double reading.",
+    "AI-supported screening was non-inferior for interval cancers, with fewer interval cancers with unfavourable characteristics.",
+    "An earlier safety analysis found a 44% reduction in screen-reading workload.",
+    "A Radiology 2026 study of 95 radiologists at 109 US facilities found an AI workflow brought generalists' cancer detection rate and recall PPV on par with specialists.",
+    "In the UK, the Society of Radiographers reported a sonography vacancy rate of 24.2%."
+  ],
+  "body": [
+    "MASAI is described as the first randomised trial of AI in a national breast screening programme. Women aged 40 to 74 were invited to screen. The investigators say it shows AI can reduce radiologists' workload without replacing them.",
+    "The US study notes that about 70% of screening mammography there is read by general radiologists rather than breast imaging specialists, and that its workflow combined several AI stages.",
+    "On the workforce side, five UK organisations published a Collaborative Ultrasound Manifesto in June 2026 calling for protected training capacity, statutory regulation and national workforce planning."
+  ],
+  "matters": "Screening programmes need enough readers and sonographers. AI may ease the load, but the evidence is for supervised use alongside people.",
+  "note": "Summarised from AJMC, ASCO Post, EurekAlert, RSNA and Society of Radiographers pages. The full papers were not read.",
+  "sources": [
+    {
+      "title": "AI-supported mammography caught more cancers during screening",
+      "publisher": "AJMC, 29 January 2026",
+      "url": "https://ajmc.com/view/ai-supported-mammography-caught-more-cancers-during-screening"
+    },
+    {
+      "title": "Interval cancer rate with AI-supported mammography screening",
+      "publisher": "The ASCO Post, 12 February 2026",
+      "url": "https://ascopost.com/articles/2026/02-february/interval-cancer-rate-with-ai-supported-mammography-screening/"
+    },
+    {
+      "title": "Closing the performance gap between generalists and breast imaging specialists using a nationally deployed AI workflow",
+      "publisher": "Radiology 2026",
+      "url": "https://pubs.rsna.org/doi/abs/10.1148/radiol.252005"
+    },
+    {
+      "title": "Sonography vacancy rates have increased dramatically, SoR ultrasound census reveals",
+      "publisher": "Society of Radiographers, 30 March 2026",
+      "url": "https://www.sor.org/news/ultrasound/sonography-vacancy-rates-have-increased-dramatical"
+    },
+    {
+      "title": "Ultrasound professionals launch manifesto to reduce patient waiting times",
+      "publisher": "British Institute of Radiology, 8 June 2026",
+      "url": "https://bir.org.uk/media-centre/press-releases/2026/june/ultrasound-professionals-launch-manifesto-to-reduce-patient-waiting-times-for-diagnosis-and-treatment.aspx"
+    }
+  ],
+  "tags": [
+    "radiology",
+    "sonography",
+    "ultrasound",
+    "mammography",
+    "breast screening",
+    "AI"
+  ]
+}
