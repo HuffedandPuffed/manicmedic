@@ -1,0 +1,51 @@
+{
+  "slug": "nhs-galleri-multi-cancer-blood-test-trial-results",
+  "rank": 2,
+  "date": "2026-12-06",
+  "category": "cancer",
+  "title": "First randomised trial of a multi-cancer blood test misses its main goal",
+  "seo_title": "Multi-cancer blood test trial (NHS-Galleri): the results",
+  "description": "The NHS-Galleri trial found a multi-cancer blood test did not significantly cut stage III and IV cancers overall, though some other measures improved.",
+  "standfirst": "Results from NHS-Galleri, the first randomised trial of a multi-cancer early detection blood test, show the test did not significantly reduce stage III and IV cancers overall. Some secondary measures, including stage IV diagnoses and emergency presentations, moved in its favour.",
+  "points": [
+    "The trial involved 142,250 people aged 50 to 77 in England's NHS, testing annual Galleri blood screening added to usual care.",
+    "After three screening rounds there was no significant difference in stage III and IV cancers across 12 prespecified cancer types: 706 diagnoses in the test group against 688 in the control group.",
+    "More than half of people with a positive result were diagnosed with cancer. That compares with about 6% of people referred with urgent suspected cancer symptoms and 26% of women with a positive breast screening test in England.",
+    "A trade summary of the ASCO presentation reported 14% fewer stage IV diagnoses and 25% fewer emergency cancer presentations. The test's developer quoted larger stage IV reductions of 22% and 26% in the second and third rounds, so the figures depend on the analysis used.",
+    "The results were published in the New England Journal of Medicine and Nature Medicine, after first being presented at ASCO in 2026."
+  ],
+  "body": [
+    "Multi-cancer early detection tests look for fragments of tumour DNA in a blood sample. The idea is to find cancers that have no routine screening test and to catch others earlier. NHS-Galleri was designed to show whether that actually changes the stage at which cancers are diagnosed.",
+    "The answer from the main analysis was no, at least within the three screening rounds studied. The research team nonetheless described the trial as important evidence on how blood-based screening could complement existing programmes, and the secondary results suggest a shift away from the most advanced diagnoses.",
+    "None of the sources reviewed for this story reports whether the test reduced deaths from cancer. That is the outcome screening programmes ultimately have to show."
+  ],
+  "matters": "Blood-based screening is attractive, but a missed primary endpoint means it is not yet a replacement for established screening. Expect the debate over the secondary results to continue.",
+  "note": "Summarised from a university press release, ASCO Post reports, an industry summary and a trade publication. Percentages differ between sources and analyses. The journal papers themselves were not read.",
+  "sources": [
+    {
+      "title": "Major NHS trial provides new evidence on multi-cancer blood test",
+      "publisher": "Queen Mary University of London",
+      "url": "https://www.qmul.ac.uk/news/latest-news/2026/medicine-and-dentistry/fmd/major-nhs-trial-provides-new-evidence-on-multi-cancer-blood-test.html"
+    },
+    {
+      "title": "Multicancer Early Detection Screening Does Not Reduce Overall Late-Stage Cancer Incidence",
+      "publisher": "ASCO Post, October 2026",
+      "url": "https://ascopost.com/news/october-2026/multicancer-early-detection-screening-does-not-reduce-overall-late-stage-cancer-incidence/"
+    },
+    {
+      "title": "Annual Galleri Screening Reduced Stage IV Cancer Diagnoses but Missed Primary Endpoint in First Randomized MCED Trial",
+      "publisher": "ASCO Post, June 2026",
+      "url": "https://ascopost.com/news/june-2026/annual-galleri-screening-reduced-stage-iv-cancer-diagnoses-but-missed-primary-endpoint-in-first-randomized-mced-trial/"
+    },
+    {
+      "title": "Multi-Cancer Early Detection Screening Reduces Stage IV Diagnoses",
+      "publisher": "EMJ",
+      "url": "https://www.emjreviews.com/en-us/amj/oncology/news/multi-cancer-early-detection-screening-reduces-stage-iv-diagnoses/"
+    },
+    {
+      "title": "NHS-Galleri results: 26% reduction in metastatic cancer diagnoses by the third round",
+      "publisher": "Clinical Laboratory Products (reporting a GRAIL announcement)",
+      "url": "https://clpmag.com/?p=90645"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "slug": "fda-decisions-to-watch-december-2026",
-  "rank": 5,
+  "rank": 10,
   "date": "2026-12-06",
   "category": "drugs-devices",
   "title": "FDA decisions to watch in December 2026",
@@ -22,7 +22,15 @@
   "matters": "Clinicians and patients often hear about a new drug well before it reaches the pharmacy, and approval dates are the first fixed point to watch.",
   "note": "Based on the Prime Therapeutics page and the title of the Epocrates roundup. Product details beyond what is stated above were not reviewed.",
   "sources": [
-    {"title": "FDA Decisions Expected: December 2026", "publisher": "Prime Therapeutics, 13 November 2026", "url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"},
-    {"title": "November 2026 FDA drug approvals at a glance", "publisher": "Epocrates, 2 December 2026", "url": "https://www.epocrates.com/online/article/november-2026-fda-drug-approvals-at-a-glance"}
+    {
+      "title": "FDA Decisions Expected: December 2026",
+      "publisher": "Prime Therapeutics, 13 November 2026",
+      "url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
+    },
+    {
+      "title": "November 2026 FDA drug approvals at a glance",
+      "publisher": "Epocrates, 2 December 2026",
+      "url": "https://www.epocrates.com/online/article/november-2026-fda-drug-approvals-at-a-glance"
+    }
   ]
 }

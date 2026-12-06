@@ -1,0 +1,46 @@
+{
+  "slug": "heart-health-three-lancet-studies-care-gaps-costs-obesity",
+  "rank": 5,
+  "date": "2026-12-06",
+  "category": "heart-chronic",
+  "title": "Three Lancet studies on heart health: care gaps, Europe's costs and obesity",
+  "seo_title": "Heart health: three Lancet studies on gaps, costs, obesity",
+  "description": "Three recent Lancet studies: unequal heart disease care in 76 countries, a €362 billion yearly cost in Europe, and narrowing risk factors in obesity.",
+  "standfirst": "Three recent studies in Lancet journals look at heart health from different angles: how unequal care is across 76 countries, what cardiovascular disease costs 37 European countries, and how blood pressure and cholesterol have changed in people with obesity.",
+  "points": [
+    "Lancet Global Health: more than 315,000 adults in 76 countries, drawn from 109 national surveys between 2002 and 2024. Inequalities generally widened from diagnosis to disease control, and wealthier people were more likely to achieve control.",
+    "Lancet Regional Health - Europe: the total cost of cardiovascular disease in 2022 was an estimated €362 billion across 37 European countries, with almost half of it falling outside formal health and social care systems.",
+    "The European study also found wide cost differences between countries that were unrelated to disease burden.",
+    "The Lancet (July 2026): among adults aged 40 and over with obesity, differences in blood pressure and unhealthy cholesterol compared with people without obesity have narrowed or disappeared. Wider use of blood pressure medicines and statins is the likely driver.",
+    "That study is observational, so it cannot prove cause and effect, and younger adults did not benefit to the same extent."
+  ],
+  "body": [
+    "One of the co-authors of the global study said diagnosis is only the beginning, and that people need affordable medicines and continuing care to protect their hearts. The pattern it describes is of people being identified but not always reaching good control of their condition.",
+    "The European cost study is a reminder that the burden of heart disease is not limited to hospital budgets. Informal care and lost productivity account for a large part of the total.",
+    "On obesity, the Lancet findings are good news for prevention, but outside experts quoted by STAT stressed what the study does not show: whether the improved risk factors translate into fewer heart attacks, strokes or kidney problems. Obesity still raises the risk of diabetes, cancer, kidney disease and musculoskeletal conditions."
+  ],
+  "matters": "Heart disease treatment is well established. The gaps these studies point to are in access, continuity and cost, not in knowing what works.",
+  "note": "Summarised from a university news release, a European Society of Cardiology press release, STAT and the British Heart Foundation. The journal papers were not read.",
+  "sources": [
+    {
+      "title": "Professor Pasquale Maffia co-authors global heart study",
+      "publisher": "University of Glasgow, 5 November 2026",
+      "url": "https://www.gla.ac.uk/schools/infectionimmunity/newsevents/headline_1302186_en.html"
+    },
+    {
+      "title": "The economic burden of cardiovascular disease impacts society not just healthcare systems",
+      "publisher": "European Society of Cardiology, 30 November 2026",
+      "url": "https://www.escardio.org/news/press/press-releases/the-economic-burden-of-cardiovascular-disease-impacts-society-not-just-healthcare-systems/"
+    },
+    {
+      "title": "Lancet study on obesity, blood pressure and cholesterol",
+      "publisher": "STAT, 1 July 2026",
+      "url": "https://www.statnews.com/2026/07/01/lancet-obesity-blood-pressure-cholesterol-study/"
+    },
+    {
+      "title": "What's the effect of heart medicines on people with obesity?",
+      "publisher": "British Heart Foundation",
+      "url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/news/behind-the-headlines/effect-of-heart-medicines-on-obesity"
+    }
+  ]
+}

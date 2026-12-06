@@ -1,11 +1,11 @@
 {
   "slug": "prehospital-research-roundup-airway-ultrasound-priorities",
-  "rank": 4,
+  "rank": 9,
   "date": "2026-12-06",
   "category": "prehospital",
   "title": "Prehospital research roundup: airway skills, ultrasound and shared priorities",
   "seo_title": "Paramedic research roundup: airway, ultrasound, priorities",
-  "description": "Recent paramedic and EMS research: what shapes airway performance, barriers to prehospital ultrasound, and an international effort to agree research priorities.",
+  "description": "Recent paramedic and EMS research: what shapes airway performance, barriers to prehospital ultrasound and an effort to agree international research priorities.",
   "standfirst": "Four recent pieces of prehospital research and commentary: what shapes paramedic airway performance, why prehospital ultrasound is still uncommon, an international attempt to agree research priorities, and a list of 2026 papers from Ambulance Victoria.",
   "points": [
     "A qualitative study identifies influences on paramedic intubation performance, including declining clinical exposure and organisational leadership.",
@@ -22,9 +22,25 @@
   "matters": "Much of what changes paramedic practice starts as a paper like these. Keeping an eye on them is also useful material for a CPD reflection.",
   "note": "Based on article headlines and summaries, a journal abstract and a publications list. The full papers were not reviewed, so findings are limited to what those summaries state.",
   "sources": [
-    {"title": "Why Paramedic Airway Performance Varies: What EMS Leaders Can Learn from a Qualitative Study", "publisher": "JEMS, 24 July 2026", "url": "https://www.jems.com/patient-care/why-paramedic-airway-performance-varies/"},
-    {"title": "Exploring the Barriers to Implementing Prehospital Ultrasound", "publisher": "JEMS, 14 May 2026", "url": "https://www.jems.com/patient-care/exploring-the-barriers-to-implementing-prehospital-ultrasound/"},
-    {"title": "Internationally Informed Consensus on Research Priorities in Paramedicine and Emergency Medical Services (EMS)", "publisher": "Nuffield Department of Primary Care Health Sciences, University of Oxford", "url": "https://www.phc.ox.ac.uk/team/georgette-eaton/publication_modal/2435132"},
-    {"title": "2026 Peer reviewed research publications", "publisher": "Ambulance Victoria", "url": "https://www.ambulance.vic.gov.au/peer-reviewed-research-publications/2026-peer-reviewed-research-publications"}
+    {
+      "title": "Why Paramedic Airway Performance Varies: What EMS Leaders Can Learn from a Qualitative Study",
+      "publisher": "JEMS, 24 July 2026",
+      "url": "https://www.jems.com/patient-care/why-paramedic-airway-performance-varies/"
+    },
+    {
+      "title": "Exploring the Barriers to Implementing Prehospital Ultrasound",
+      "publisher": "JEMS, 14 May 2026",
+      "url": "https://www.jems.com/patient-care/exploring-the-barriers-to-implementing-prehospital-ultrasound/"
+    },
+    {
+      "title": "Internationally Informed Consensus on Research Priorities in Paramedicine and Emergency Medical Services (EMS)",
+      "publisher": "Nuffield Department of Primary Care Health Sciences, University of Oxford",
+      "url": "https://www.phc.ox.ac.uk/team/georgette-eaton/publication_modal/2435132"
+    },
+    {
+      "title": "2026 Peer reviewed research publications",
+      "publisher": "Ambulance Victoria",
+      "url": "https://www.ambulance.vic.gov.au/peer-reviewed-research-publications/2026-peer-reviewed-research-publications"
+    }
   ]
 }

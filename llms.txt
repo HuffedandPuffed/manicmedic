@@ -1,19 +1,28 @@
 # Manic Medic
 
-> Medical news from around the world, summarised plainly with every source linked. Run by Colin Bamforth, a paramedic with nearly 40 years on the road.
+> Healthcare news from around the world across all specialties, summarised plainly with every source linked. Run by Colin Bamforth, a paramedic with nearly 40 years on the road.
 
 ## Latest stories
 
 - [WHO updates Ebola recommendations as the Bundibugyo outbreak continues in DR Congo](https://manicmedic.com/news/who-updates-ebola-recommendations-bundibugyo-drc/): WHO has updated its Ebola response recommendations for the Bundibugyo outbreak in DR Congo, calling for faster trials and better security for responders.
-- [Who is responsible when clinical AI gets it wrong? The AMA sets out its position](https://manicmedic.com/news/ama-clinical-ai-liability-who-is-responsible/): The American Medical Association says liability for clinical AI errors should follow who has control: physicians, developers and the organisations that deploy it.
-- [Stanford's 2026 AI Index: medical AI is growing fast, but clinical impact is less certain](https://manicmedic.com/news/stanford-ai-index-2026-medicine-chapter/): The 2026 AI Index medicine chapter: 258 FDA AI device authorisations in 2025, AI Overviews on most health searches, and a gap between model scores and clinical impact.
-- [Prehospital research roundup: airway skills, ultrasound and shared priorities](https://manicmedic.com/news/prehospital-research-roundup-airway-ultrasound-priorities/): Recent paramedic and EMS research: what shapes airway performance, barriers to prehospital ultrasound, and an international effort to agree research priorities.
+- [First randomised trial of a multi-cancer blood test misses its main goal](https://manicmedic.com/news/nhs-galleri-multi-cancer-blood-test-trial-results/): The NHS-Galleri trial found a multi-cancer blood test did not significantly cut stage III and IV cancers overall, though some other measures improved.
+- [Measles is surging in 2026: what the numbers show from the Americas to Bangladesh](https://manicmedic.com/news/measles-surge-2026-americas-bangladesh-guatemala/): Measles is rising worldwide in 2026, with the Americas at their highest since 2004 and deadly outbreaks in Bangladesh and Guatemala.
+- [Who is responsible when clinical AI gets it wrong? The AMA sets out its position](https://manicmedic.com/news/ama-clinical-ai-liability-who-is-responsible/): The AMA says liability for clinical AI errors should follow control: physicians, developers and the organisations that deploy the tools each carry part.
+- [Three Lancet studies on heart health: care gaps, Europe's costs and obesity](https://manicmedic.com/news/heart-health-three-lancet-studies-care-gaps-costs-obesity/): Three recent Lancet studies: unequal heart disease care in 76 countries, a €362 billion yearly cost in Europe, and narrowing risk factors in obesity.
+- [New Zealand's emergency departments: what the ACEM report and the official figures show](https://manicmedic.com/news/new-zealand-emergency-departments-acem-report-and-targets/): ACEM calls New Zealand's emergency departments in crisis. Government figures show about three in four patients seen within six hours, against a 95% target.
+- [Over a billion people live with a mental health condition, and funding has not moved](https://manicmedic.com/news/world-mental-health-who-data-funding-gap/): WHO data shows over a billion people live with a mental health condition, while median government spending stays at 2% of health budgets.
+- [Stanford's 2026 AI Index: medical AI is growing fast, but clinical impact is less certain](https://manicmedic.com/news/stanford-ai-index-2026-medicine-chapter/): The 2026 AI Index medicine chapter: 258 FDA AI device authorisations in 2025, AI summaries on most health searches, and a gap before clinical impact.
+- [Prehospital research roundup: airway skills, ultrasound and shared priorities](https://manicmedic.com/news/prehospital-research-roundup-airway-ultrasound-priorities/): Recent paramedic and EMS research: what shapes airway performance, barriers to prehospital ultrasound and an effort to agree international research priorities.
 - [FDA decisions to watch in December 2026](https://manicmedic.com/news/fda-decisions-to-watch-december-2026/): Drug decisions the FDA is expected to make in December 2026, including CagriSema, a first Orencia biosimilar and imlifidase on 19 December.
 
 ## Topics
 
+- [Global health](https://manicmedic.com/category/global-health/): Outbreaks, vaccines, guidelines and public health news from around the world.
 - [AI in medicine](https://manicmedic.com/category/ai-in-medicine/): How artificial intelligence is being used, tested and regulated in healthcare.
-- [Global health](https://manicmedic.com/category/global-health/): Outbreaks, guidelines and public health news from around the world.
+- [Cancer](https://manicmedic.com/category/cancer/): Screening, diagnosis and treatment research and news.
+- [Heart & chronic disease](https://manicmedic.com/category/heart-chronic/): Cardiovascular disease, diabetes, obesity and long-term conditions.
+- [Mental health](https://manicmedic.com/category/mental-health/): Data, services and policy on mental health worldwide.
+- [Health systems & policy](https://manicmedic.com/category/health-systems/): Hospitals, workforce, funding and the way care is organised.
 - [Prehospital & emergency](https://manicmedic.com/category/prehospital/): Paramedic, ambulance and emergency care research and news.
 - [Drugs & devices](https://manicmedic.com/category/drugs-devices/): Regulatory decisions, approvals and new treatments.
 

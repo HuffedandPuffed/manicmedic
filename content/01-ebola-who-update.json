@@ -22,10 +22,30 @@
   "matters": "The outbreak sits in one of the hardest operating environments for a response. Security, trust and access are being named alongside the science.",
   "note": "Summarised from news reports of WHO's update, a reprint of the WHO release and a Norwegian clinical news item. Reports differ slightly on the announcement date (25 or 27 November), so this page uses the 27 November date that WHO's own release carries according to a citing source.",
   "sources": [
-    {"title": "WHO updates Ebola response recommendations, urging better security and faster research", "publisher": "The Star (Xinhua), 27 November 2026", "url": "https://www.thestar.com.my/news/world/2026/11/28/who-updates-ebola-response-recommendations-urging-better-security-and-faster-research"},
-    {"title": "WHO Updates Guidelines To Control Ebola Outbreak In DR Congo", "publisher": "RTTNews", "url": "https://www.rttnews.com/3719160/who-updates-guidelines-to-control-ebola-outbreak-in-dr-congo.aspx"},
-    {"title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research", "publisher": "National Tribune (WHO release)", "url": "https://www.nationaltribune.com.au/who-issues-updated-ebola-response-recommendations-calling-for-improved-security-and-accelerated-research/"},
-    {"title": "Ebolaepidemien: Det haster med vaksiner", "publisher": "Norsk Helseinformatikk, 3 December 2026", "url": "https://nhi.no/for-helsepersonell/fra-vitenskapen/ebolaepidemien-det-haster-med-vaksiner"},
-    {"title": "Experts convened by WHO advise on candidate treatments and vaccines for Ebola disease caused by Bundibugyo virus", "publisher": "WHO, 28 May 2026", "url": "https://who.int/news/item/28-05-2026-experts-convened-by-who-advise-on-candidate-treatments-and-vaccines-for-ebola-disease-caused-by-bundibugyo-virus"}
+    {
+      "title": "WHO updates Ebola response recommendations, urging better security and faster research",
+      "publisher": "The Star (Xinhua), 27 November 2026",
+      "url": "https://www.thestar.com.my/news/world/2026/11/28/who-updates-ebola-response-recommendations-urging-better-security-and-faster-research"
+    },
+    {
+      "title": "WHO Updates Guidelines To Control Ebola Outbreak In DR Congo",
+      "publisher": "RTTNews",
+      "url": "https://www.rttnews.com/3719160/who-updates-guidelines-to-control-ebola-outbreak-in-dr-congo.aspx"
+    },
+    {
+      "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
+      "publisher": "National Tribune (WHO release)",
+      "url": "https://www.nationaltribune.com.au/who-issues-updated-ebola-response-recommendations-calling-for-improved-security-and-accelerated-research/"
+    },
+    {
+      "title": "Ebolaepidemien: Det haster med vaksiner",
+      "publisher": "Norsk Helseinformatikk, 3 December 2026",
+      "url": "https://nhi.no/for-helsepersonell/fra-vitenskapen/ebolaepidemien-det-haster-med-vaksiner"
+    },
+    {
+      "title": "Experts convened by WHO advise on candidate treatments and vaccines for Ebola disease caused by Bundibugyo virus",
+      "publisher": "WHO, 28 May 2026",
+      "url": "https://who.int/news/item/28-05-2026-experts-convened-by-who-advise-on-candidate-treatments-and-vaccines-for-ebola-disease-caused-by-bundibugyo-virus"
+    }
   ]
 }

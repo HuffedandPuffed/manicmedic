@@ -1,0 +1,51 @@
+{
+  "slug": "new-zealand-emergency-departments-acem-report-and-targets",
+  "rank": 6,
+  "date": "2026-12-06",
+  "category": "health-systems",
+  "title": "New Zealand's emergency departments: what the ACEM report and the official figures show",
+  "seo_title": "NZ emergency departments: ACEM report and targets",
+  "description": "ACEM calls New Zealand's emergency departments in crisis. Government figures show about three in four patients seen within six hours, against a 95% target.",
+  "standfirst": "The Australasian College for Emergency Medicine says New Zealand's emergency departments are in crisis, citing rising patient numbers, sicker patients and a chronic shortage of beds. Government figures show roughly three in four patients are admitted, treated or discharged within six hours, against a target of 95%.",
+  "points": [
+    "ACEM Aotearoa New Zealand published its first State of Emergency report on 30 September 2026, describing emergency departments as in crisis. It says around 1.4 million patients attended in 2024-25, up 21% over the past decade.",
+    "It points to soaring patient numbers, more seriously unwell people needing hospital care and a chronic bed shortage. The college wants emergency care at the centre of every party's health policy.",
+    "The government target is that 95% of patients are admitted, discharged or transferred within six hours. The factsheets show 74.2% for the quarter ending December 2025 and 74.4% for the quarter ending March 2026, and 1News reports 76.3% for April to June 2026.",
+    "ACEM's July 2026 snapshot of Australian and New Zealand departments found 38% had funded but unfilled emergency specialist positions, and 130,134 visits in 2024-25 lasted more than 24 hours. Those figures cover both countries.",
+    "In August, nurses at Auckland's North Shore Hospital wrote to Health New Zealand about conditions, saying the emergency department was at times up to 300% over capacity."
+  ],
+  "body": [
+    "The government's own factsheet describes performance as improving despite continued elevated demand. It lists measures including an additional $25 million announced in March 2026 to prepare the health system for higher demand, fast-track models at the front door of several emergency departments, expanded Hospital in the Home services, a new Surgical Assessment Unit at Dunedin Hospital and an expanded emergency department at Nelson Hospital.",
+    "The two sets of figures are not in direct conflict. One is a performance measure against a target, the other is a professional body's assessment of capacity and workforce. Together they show a system that is getting better against its own measure while still well short of the target.",
+    "The 38% and 130,134 figures cover Australia and New Zealand together, so they should not be read as New Zealand numbers alone."
+  ],
+  "matters": "Emergency department delays are usually a sign of pressure across the whole hospital, particularly bed availability, so ambulance services feel them directly as well.",
+  "note": "Summarised from a 1News report on the ACEM document, government target factsheets, an ACEM news item and The Spinoff. The ACEM State of Emergency report itself was not read.",
+  "sources": [
+    {
+      "title": "New Zealand's emergency departments in 'crisis', report says",
+      "publisher": "1News, 30 September 2026",
+      "url": "https://www.1news.co.nz/2026/09/30/new-zealands-emergency-departments-in-crisis-report-says/"
+    },
+    {
+      "title": "Government target 1: shorter stays in emergency departments (quarter ending March 2026)",
+      "publisher": "Department of the Prime Minister and Cabinet",
+      "url": "https://www.dpmc.govt.nz/sites/default/files/2026-09/gt-factsheet-target-1-jun26.pdf"
+    },
+    {
+      "title": "Government target 1: shorter stays in emergency departments (quarter ending December 2025)",
+      "publisher": "Department of the Prime Minister and Cabinet",
+      "url": "https://www.dpmc.govt.nz/sites/default/files/2026-06/gt-factsheet-target-1-mar26.pdf"
+    },
+    {
+      "title": "ACEM snapshot highlights ED challenges",
+      "publisher": "Australasian College for Emergency Medicine, July 2026",
+      "url": "https://acem.org.au/News/July-2026/ACEM%c2%a0%e2%80%98snapshot%e2%80%99%c2%a0highlights%c2%a0ED%c2%a0challenges"
+    },
+    {
+      "title": "New Zealand's hospital headaches, by the numbers",
+      "publisher": "The Spinoff, 26 August 2026",
+      "url": "https://thespinoff.co.nz/_/26-08-2026/new-zealands-hospital-headaches-by-the-numbers"
+    }
+  ]
+}

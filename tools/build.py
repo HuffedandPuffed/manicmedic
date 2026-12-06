@@ -16,11 +16,15 @@ from html import escape as esc
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = "https://manicmedic.com"
 SITE = "Manic Medic"
-TAGLINE = "Medical news from around the world, with the sources"
+TAGLINE = "Healthcare news from around the world, with the sources"
 
 CATEGORIES = {
+    "global-health": ("Global health", "Outbreaks, vaccines, guidelines and public health news from around the world."),
     "ai-in-medicine": ("AI in medicine", "How artificial intelligence is being used, tested and regulated in healthcare."),
-    "global-health": ("Global health", "Outbreaks, guidelines and public health news from around the world."),
+    "cancer": ("Cancer", "Screening, diagnosis and treatment research and news."),
+    "heart-chronic": ("Heart & chronic disease", "Cardiovascular disease, diabetes, obesity and long-term conditions."),
+    "mental-health": ("Mental health", "Data, services and policy on mental health worldwide."),
+    "health-systems": ("Health systems & policy", "Hospitals, workforce, funding and the way care is organised."),
     "prehospital": ("Prehospital & emergency", "Paramedic, ambulance and emergency care research and news."),
     "drugs-devices": ("Drugs & devices", "Regulatory decisions, approvals and new treatments."),
 }
@@ -80,11 +84,10 @@ def head(title, desc, canonical, og_type="website", jsonld=None, depth=0):
 
 
 def header(current=""):
-    items = [("/", "News", "home")]
-    for slug, (name, _) in CATEGORIES.items():
-        items.append((f"/category/{slug}/", name, slug))
-    items.append(("/cpd/", "CPD templates", "cpd"))
-    items.append(("/about/", "About", "about"))
+    items = [("/", "News", "home"), ("/topics/", "Topics", "topics"),
+             ("/cpd/", "CPD templates", "cpd"), ("/about/", "About", "about")]
+    if current in CATEGORIES:
+        current = "topics"
     lis = ""
     for href, label, key in items:
         cur = ' aria-current="page"' if key == current else ""
@@ -142,15 +145,15 @@ def build_home(stories):
           "description": TAGLINE, "publisher": {"@type": "Organization", "name": SITE, "url": BASE + "/"}}
     cards = card(stories[0], lead=True) + "".join(card(s) for s in stories[1:])
     html = head(f"{SITE}: global medical news with sources",
-                "Medical news from around the world, including AI in medicine, global health and paramedic research. Short summaries with the sources linked.",
+                "Healthcare news from around the world, covering cancer, heart disease, mental health, outbreaks, AI in medicine and emergency care. Short summaries with the sources linked.",
                 BASE + "/", jsonld=ld)
     html += header("home")
     html += f"""  <main id="main">
     <section class="hero">
       <div class="wrap">
-        <span class="eyebrow">MEDICAL NEWS &middot; WORLDWIDE</span>
-        <h1>The medical news that matters, <em>with the sources</em>.</h1>
-        <p class="lead">Short, plain summaries of global health, AI in medicine and emergency care news. Every story links to where it came from so you can check it yourself.</p>
+        <span class="eyebrow">HEALTHCARE NEWS &middot; WORLDWIDE</span>
+        <h1>The healthcare news that matters, <em>with the sources</em>.</h1>
+        <p class="lead">Short, plain summaries of news from every part of healthcare and every part of the world. Every story links to where it came from so you can check it yourself.</p>
       </div>
     </section>
     <section><div class="wrap"><h2 class="sec">Latest stories</h2><div class="grid">{cards}</div></div></section>
@@ -225,15 +228,33 @@ def build_category(slug, stories):
     write(f"category/{slug}/index.html", html)
 
 
+def build_topics(stories):
+    url = BASE + "/topics/"
+    html = head(f"All topics | {SITE}", "Browse healthcare news by topic: global health, cancer, heart disease, mental health, health systems, AI in medicine, emergency care and drugs.", url, depth=1)
+    html += header("topics")
+    cards = ""
+    for slug, (name, blurb) in CATEGORIES.items():
+        n = sum(1 for s in stories if s["category"] == slug)
+        cards += (f'<div class="card"><h3><a href="/category/{slug}/">{esc(name)}</a></h3><p>{esc(blurb)}</p>'
+                  f'<span class="meta">{n} {"story" if n == 1 else "stories"}</span></div>')
+    html += f"""  <main id="main">
+    <section><div class="wrap"><p class="crumbs"><a href="/">News</a> / Topics</p><h1 style="margin:0 0 8px;color:var(--navy)">Topics</h1>
+    <p style="color:var(--muted);margin:0 0 26px">Healthcare news from every region, sorted by subject.</p><div class="grid">{cards}</div></div></section>
+  </main>
+"""
+    html += footer()
+    write("topics/index.html", html)
+
+
 def build_about():
     url = BASE + "/about/"
-    html = head(f"About {SITE}", "Manic Medic is a medical news site with short summaries and linked sources, run by paramedic and author Colin Bamforth.", url, depth=1)
+    html = head(f"About {SITE}", "Manic Medic is a global healthcare news site with short summaries and linked sources, run by paramedic and author Colin Bamforth.", url, depth=1)
     html += header("about")
     html += f"""  <main id="main">
     <article class="story"><div class="narrow">
       <h1>About {SITE}</h1>
-      <p class="standfirst">Medical news from around the world, summarised plainly, with every source linked.</p>
-      <p>Manic Medic is run by Colin Bamforth, a paramedic with nearly 40 years on the road and an author of fiction and non-fiction books. The site covers global health, AI in medicine, paramedic and emergency care research, and drug and device decisions.</p>
+      <p class="standfirst">Healthcare news from around the world, summarised plainly, with every source linked.</p>
+      <p>Manic Medic is run by Colin Bamforth, a paramedic with nearly 40 years on the road and an author of fiction and non-fiction books. The site covers all areas of healthcare in every region: outbreaks and vaccines, cancer, heart and chronic disease, mental health, health systems, AI in medicine, paramedic and emergency care, and drug and device decisions.</p>
       <h2>How stories are written</h2>
       <p>Each story is a short summary in our own words, with the original sources linked underneath so you can read them in full. Each one says how it was put together, including where only a headline or abstract was read. If a source is wrong, or we get something wrong, the correction goes on the page.</p>
       <h2>What this site is not</h2>
@@ -271,14 +292,14 @@ def build_feeds(stories):
            f'<link>{BASE}/</link><description>{esc(TAGLINE)}</description><language>en-nz</language>\n{items}</channel></rss>\n')
     write("feed.xml", rss)
 
-    urls = [(BASE + "/", max(s["date"] for s in stories)), (BASE + "/about/", "2026-12-06"), (BASE + "/cpd/", "2026-11-02")]
+    urls = [(BASE + "/", max(s["date"] for s in stories)), (BASE + "/topics/", "2026-12-06"), (BASE + "/about/", "2026-12-06"), (BASE + "/cpd/", "2026-11-02")]
     urls += [(f"{BASE}/category/{c}/", max([s["date"] for s in stories if s["category"] == c] or ["2026-12-06"])) for c in CATEGORIES]
     urls += [(f"{BASE}/news/{s['slug']}/", s["date"]) for s in stories]
     sm = "".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{d}</lastmod>\n  </url>\n" for u, d in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm}</urlset>\n')
 
     lines = [f"# {SITE}", "",
-             "> Medical news from around the world, summarised plainly with every source linked. Run by Colin Bamforth, a paramedic with nearly 40 years on the road.", "",
+             "> Healthcare news from around the world across all specialties, summarised plainly with every source linked. Run by Colin Bamforth, a paramedic with nearly 40 years on the road.", "",
              "## Latest stories", ""]
     lines += [f"- [{s['title']}]({BASE}/news/{s['slug']}/): {s['description']}" for s in stories]
     lines += ["", "## Topics", ""]
@@ -292,13 +313,14 @@ def build_feeds(stories):
 
 def main():
     stories = load_stories()
-    for d in ("news", "category", "about"):
+    for d in ("news", "category", "about", "topics"):
         shutil.rmtree(ROOT / d, ignore_errors=True)
     build_home(stories)
     for s in stories:
         build_story(s, stories)
     for slug in CATEGORIES:
         build_category(slug, stories)
+    build_topics(stories)
     build_about()
     build_404()
     build_feeds(stories)

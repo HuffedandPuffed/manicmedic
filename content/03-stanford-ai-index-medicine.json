@@ -1,11 +1,11 @@
 {
   "slug": "stanford-ai-index-2026-medicine-chapter",
-  "rank": 3,
+  "rank": 8,
   "date": "2026-12-06",
   "category": "ai-in-medicine",
   "title": "Stanford's 2026 AI Index: medical AI is growing fast, but clinical impact is less certain",
   "seo_title": "Stanford AI Index 2026: what it says about medicine",
-  "description": "The 2026 AI Index medicine chapter: 258 FDA AI device authorisations in 2025, AI Overviews on most health searches, and a gap between model scores and clinical impact.",
+  "description": "The 2026 AI Index medicine chapter: 258 FDA AI device authorisations in 2025, AI summaries on most health searches, and a gap before clinical impact.",
   "standfirst": "Stanford's 2026 AI Index says AI in medicine advanced on several fronts in 2025, but that strong model performance has not consistently translated into real-world clinical impact. The chapter's figures show how quickly the field is growing.",
   "points": [
     "258 FDA-authorised AI-enabled medical devices in 2025, and a cumulative total of nearly 1,400 from 1995 to 2025.",
@@ -22,7 +22,15 @@
   "matters": "The headline is not that AI works or fails. It is that deployment is far ahead of the evidence on patient outcomes, which is where governance and good trials have to catch up.",
   "note": "Figures are taken from the chart captions on the report's Medicine chapter page and the chapter overview in its PDF. The full chapter was not reviewed, so the sections on sepsis prediction and ambient documentation are not summarised here.",
   "sources": [
-    {"title": "Medicine | The 2026 AI Index Report", "publisher": "Stanford HAI", "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/medicine"},
-    {"title": "AI Index Report 2026, Chapter 6: Medicine (PDF)", "publisher": "Stanford HAI", "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_6_medicine.pdf"}
+    {
+      "title": "Medicine | The 2026 AI Index Report",
+      "publisher": "Stanford HAI",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/medicine"
+    },
+    {
+      "title": "AI Index Report 2026, Chapter 6: Medicine (PDF)",
+      "publisher": "Stanford HAI",
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_6_medicine.pdf"
+    }
   ]
 }
