@@ -89,6 +89,15 @@ def tag_pages(stories):
     return {k: v for k, v in tag_map(stories).items() if len(v[1]) >= 2}
 
 
+def cpd_minutes(s):
+    """Suggested claimable CPD time: reading the summary (200 wpm) plus about 4 minutes per source checked, to the nearest 5, minimum 15."""
+    if s.get("cpd_minutes"):
+        return s["cpd_minutes"]
+    words = sum(len(x.split()) for x in [s["standfirst"], s["matters"]] + s["points"] + s["body"])
+    raw = words / 200 + 4 * len(s["sources"])
+    return max(15, int(round(raw / 5.0)) * 5)
+
+
 def nice_date(dt):
     return f"{dt.day} {dt.strftime('%B %Y')}"
 
@@ -164,7 +173,7 @@ def card(s, lead=False):
     return (f'<article class="{cls}"><a class="chip" href="/category/{s["category"]}/">{esc(name)}</a>'
             f'<h3><a href="/news/{s["slug"]}/">{esc(s["title"])}</a></h3>'
             f'<p>{esc(s["standfirst"] if lead else s["description"])}</p>'
-            f'<span class="meta">{nice_date(s["dt"])} &middot; {len(s["sources"])} sources</span></article>')
+            f'<span class="meta">{nice_date(s["dt"])} &middot; {len(s["sources"])} sources &middot; CPD about {cpd_minutes(s)} min</span></article>')
 
 
 def cpd_promo():
@@ -275,7 +284,7 @@ def build_story(s, stories):
       <section class="sources" aria-labelledby="src"><h2 id="src">Sources</h2><ol>{sources}</ol></section>
       <p class="note"><strong>How this was put together.</strong> {esc(s['note'])}</p>
       <p class="note">{esc(DISCLAIMER)}</p>
-      <div class="cpdbox"><h2>Paramedic? Keep your CPD in order.</h2><p>Reading like this counts towards your learning. Templates to record it for NZ, Australia, UK and USA requirements.</p><a class="btn btn-primary" href="/cpd/#free">Get the free reflection template</a></div>
+      <div class="cpdbox"><h2>Suggested CPD time: about {cpd_minutes(s)} minutes</h2><p>That allows for reading this summary and checking the {len(s['sources'])} linked sources. It is a suggestion only: claim the time you actually spend, write a short reflection on what you learned and what you will change in practice, and check your registration body's rules on reading and self-directed learning.</p><p>Record it with templates for NZ, Australia, UK and USA requirements.</p><a class="btn btn-primary" href="/cpd/#free">Get the free reflection template</a></div>
     </div></article>
     <section class="alt"><div class="wrap"><h2 class="sec">More stories</h2><div class="grid">{rel}</div></div></section>
   </main>
@@ -296,7 +305,7 @@ def build_category(slug, stories):
     cards = "".join(card(s) for s in items) or "<p>No stories yet.</p>"
     html += f"""  <main id="main">
     <section><div class="wrap"><p class="crumbs"><a href="/">News</a> / {esc(name)}</p><h1 style="margin:0 0 8px;color:var(--navy)">{esc(name)}</h1>
-    <p style="color:var(--muted);margin:0 0 26px">{esc(blurb)}</p><div class="grid">{cards}</div></div></section>
+    <p style="color:var(--muted);margin:0 0 26px">{esc(blurb)} Reading every story here is about {sum(cpd_minutes(x) for x in items)} minutes of suggested CPD time.</p><div class="grid">{cards}</div></div></section>
   </main>
 """
     html += footer()
