@@ -112,6 +112,7 @@ def head(title, desc, canonical, og_type="website", jsonld=None, depth=0, feed=N
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="msvalidate.01" content="FB4460FD8FEEBB896032B8892087FCF6">
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(desc, quote=True)}">
   <link rel="canonical" href="{canonical}">
