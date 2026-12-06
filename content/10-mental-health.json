@@ -1,0 +1,46 @@
+{
+  "slug": "world-mental-health-who-data-funding-gap",
+  "rank": 7,
+  "date": "2026-12-06",
+  "category": "mental-health",
+  "title": "Over a billion people live with a mental health condition, and funding has not moved",
+  "seo_title": "World mental health: WHO data and the funding gap",
+  "description": "WHO data shows over a billion people live with a mental health condition, while median government spending stays at 2% of health budgets.",
+  "standfirst": "The World Health Organization's latest global figures show more than a billion people live with a mental health condition and most do not receive adequate care. Median government spending on mental health has stayed at 2% of health budgets since 2017.",
+  "points": [
+    "More than 1 billion people are living with a mental health condition, according to WHO's World mental health today report.",
+    "Anxiety and depressive disorders are the most common types in both men and women, and women are disproportionately affected overall.",
+    "Median government spending on mental health remains 2% of total health budgets, unchanged since 2017.",
+    "71% of countries meet at least three of five WHO criteria for integrating mental health into primary care.",
+    "The companion Mental Health Atlas 2024 draws on data from 144 countries. In the WHO European Region, about one in six people, around 140 million, live with a mental health condition."
+  ],
+  "body": [
+    "The headline figures come from two WHO reports released in September 2025, which remain its most recent global update. They were published ahead of a United Nations high-level meeting on noncommunicable diseases and mental health, and the Director-General said mental health care must be treated as a basic right, not a privilege.",
+    "The reports record some progress, including wider integration of mental health into primary care and mental health support in emergency responses. The main gap is investment. Spending has not changed in the better part of a decade while demand has grown.",
+    "A WHO Executive Board document dated 20 November 2026 reports on implementation of the organisation's mental health decisions. It was not reviewed in detail for this story."
+  ],
+  "matters": "Prevalence is only part of the picture. Whether people can reach care depends on workforce and funding, which is where the numbers have stalled.",
+  "note": "Summarised from WHO and PAHO pages. Figures are from September 2025 reports and the WHO Europe fact sheet updated January 2026. The full reports were not read.",
+  "sources": [
+    {
+      "title": "Over a billion people living with mental health conditions, services require urgent scale-up",
+      "publisher": "WHO, 2 September 2025",
+      "url": "https://www.who.int/news/item/02-09-2025-over-a-billion-people-living-with-mental-health-conditions-services-require-urgent-scale-up"
+    },
+    {
+      "title": "Over a billion people living with mental health conditions: services require urgent scale-up",
+      "publisher": "PAHO",
+      "url": "https://www.paho.org/en/news/2-9-2025-over-billion-people-living-mental-health-conditions-services-require-urgent-scale"
+    },
+    {
+      "title": "Mental health fact sheet",
+      "publisher": "WHO Europe, updated January 2026",
+      "url": "https://www.who.int/europe/news-room/fact-sheets/item/mental-health"
+    },
+    {
+      "title": "Mental health: implementation of WHO governing bodies resolutions and decisions (EB160/9)",
+      "publisher": "WHO Executive Board, 20 November 2026",
+      "url": "https://apps.who.int/gb/ebwha/pdf_files/EB160/B160_9-en.pdf"
+    }
+  ]
+}

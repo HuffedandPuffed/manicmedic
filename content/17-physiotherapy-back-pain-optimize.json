@@ -1,0 +1,61 @@
+{
+  "slug": "physiotherapy-vs-cbt-chronic-back-pain-optimize",
+  "rank": 17,
+  "date": "2026-12-06",
+  "category": "allied-health",
+  "title": "Physiotherapy gave a small edge over CBT for chronic low back pain in the OPTIMIZE trial",
+  "seo_title": "Physiotherapy vs CBT for chronic back pain: OPTIMIZE",
+  "description": "In a 749-person trial, physical therapy slightly improved function more than CBT for chronic low back pain, while pain relief did not differ significantly.",
+  "standfirst": "The OPTIMIZE trial in Annals of Internal Medicine found physical therapy gave slightly greater functional improvement than cognitive behavioural therapy for chronic low back pain, with no significant difference in pain.",
+  "points": [
+    "749 adults with chronic low back pain were randomised to 8 weeks of physical therapy or cognitive behavioural therapy (CBT).",
+    "After 10 weeks, physical therapy gave slightly greater improvement in function. Pain improvement was not significantly different.",
+    "A summary advises starting with physical therapy but setting expectations, as gains are small.",
+    "Two Canadian cluster trials tested physiotherapists inside primary care teams for low back pain and for hip or knee pain.",
+    "In the back pain trial the physiotherapist-led model improved function on the Roland Morris scale (mean difference -1.61)."
+  ],
+  "body": [
+    "OPTIMIZE was a sequential, multiple-assignment trial across three health systems, published in April 2026. Guidelines already recommend non-drug treatments first for chronic low back pain. The trial adds evidence on how to sequence them, and on what to expect.",
+    "The Canadian trials randomised 20 practices (739 participants) for back pain and 14 practices (647 participants) for hip or knee pain. Findings come from a conference abstract in the International Journal of Integrated Care.",
+    "Elsewhere in allied health this year, the Royal College of Occupational Therapists opened consultation on a draft dementia practice guideline on 27 May 2026, and the Academy of Nutrition and Dietetics published a position paper on medical nutrition therapy for chronic disease."
+  ],
+  "matters": "Back pain is a leading cause of disability. Knowing that benefits are modest helps clinicians and patients set realistic goals.",
+  "note": "Summarised from epocrates, Tufts and 2 Minute Medicine summaries, a conference abstract and professional body pages. The full OPTIMIZE paper was not read.",
+  "sources": [
+    {
+      "title": "Physical therapy offers modest edge in chronic low back pain care",
+      "publisher": "Epocrates, 21 April 2026",
+      "url": "https://www.epocrates.com/online/article/physical-therapy-offers-modest-edge-in-chronic-low-back-pain-care"
+    },
+    {
+      "title": "Physical therapy is a good choice for chronic lower back pain management",
+      "publisher": "Tufts Health & Nutrition Letter",
+      "url": "https://www.nutritionletter.tufts.edu/bone-joint-health/physical-therapy-is-a-good-choice-for-chronic-lower-back-pain-management/"
+    },
+    {
+      "title": "Evaluating the impact of integrating physiotherapists in primary care teams in Canada",
+      "publisher": "International Journal of Integrated Care",
+      "url": "https://reference-global.com/article/10.5334/ijic.ICIC26123"
+    },
+    {
+      "title": "Latest news: draft occupational therapy practice guideline for dementia",
+      "publisher": "Royal College of Occupational Therapists",
+      "url": "https://www.rcot.co.uk/latest-news?page=5"
+    },
+    {
+      "title": "The effectiveness of medical nutrition therapy in prevention and treatment of chronic disease",
+      "publisher": "Academy of Nutrition and Dietetics",
+      "url": "https://www.eatrightpro.org/practice/guidelines-and-positions/academy-positions/the-effectiveness-of-mnt-in-prevention-and-treatment-of-chronic-disease"
+    }
+  ],
+  "tags": [
+    "physiotherapy",
+    "low back pain",
+    "occupational therapy",
+    "dietetics",
+    "chiropractic",
+    "podiatry",
+    "speech pathology",
+    "rehabilitation"
+  ]
+}

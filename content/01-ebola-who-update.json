@@ -1,0 +1,51 @@
+{
+  "slug": "who-updates-ebola-recommendations-bundibugyo-drc",
+  "rank": 1,
+  "date": "2026-12-06",
+  "category": "global-health",
+  "title": "WHO updates Ebola recommendations as the Bundibugyo outbreak continues in DR Congo",
+  "seo_title": "WHO Ebola recommendations update: Bundibugyo, DR Congo",
+  "description": "WHO has updated its Ebola response recommendations for the Bundibugyo outbreak in DR Congo, calling for faster trials and better security for responders.",
+  "standfirst": "The World Health Organization has updated its response recommendations for the Ebola outbreak caused by Bundibugyo virus in the Democratic Republic of the Congo. It wants candidate vaccines and treatments tested faster, and stronger protection for the people responding.",
+  "points": [
+    "WHO's update is dated 27 November 2026 and follows the third meeting of the International Health Regulations Emergency Committee on 17 November.",
+    "It calls for intensified action in areas where new cases are appearing or community transmission is rising.",
+    "Insecurity is described as a significant obstacle, affecting humanitarian access and the protection of patients, health workers and health facilities.",
+    "Faster research is encouraged, but trials must still meet strict safety, scientific and ethical requirements.",
+    "Separately, the Uganda Virus Research Institute has started what is reported as Africa's first phase 1 trial of an mRNA-based vaccine candidate against Bundibugyo virus."
+  ],
+  "body": [
+    "The only licensed Ebola vaccine, Ervebo, is approved for outbreaks caused by the most common Ebola virus in Africa, which is not Bundibugyo. Back in May, WHO's advisory groups recommended that the candidate treatments and vaccines under consideration be used only inside clinical trials, so that the outbreak produces robust data.",
+    "The Emergency Committee's chair, Professor Lucille Blumberg, said stopping the outbreak will need coordinated and accelerated action to find cases earlier and to prevent infections in health-care settings. For clinicians anywhere, infection prevention in the places where patients are treated is one of the stated priorities.",
+    "The Norwegian Health Information service reported on 3 December that the Ugandan phase 1 trial has begun, and that WHO had previously declared the epidemic a public health emergency of international concern."
+  ],
+  "matters": "The outbreak sits in one of the hardest operating environments for a response. Security, trust and access are being named alongside the science.",
+  "note": "Summarised from news reports of WHO's update, a reprint of the WHO release and a Norwegian clinical news item. Reports differ slightly on the announcement date (25 or 27 November), so this page uses the 27 November date that WHO's own release carries according to a citing source.",
+  "sources": [
+    {
+      "title": "WHO updates Ebola response recommendations, urging better security and faster research",
+      "publisher": "The Star (Xinhua), 27 November 2026",
+      "url": "https://www.thestar.com.my/news/world/2026/11/28/who-updates-ebola-response-recommendations-urging-better-security-and-faster-research"
+    },
+    {
+      "title": "WHO Updates Guidelines To Control Ebola Outbreak In DR Congo",
+      "publisher": "RTTNews",
+      "url": "https://www.rttnews.com/3719160/who-updates-guidelines-to-control-ebola-outbreak-in-dr-congo.aspx"
+    },
+    {
+      "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
+      "publisher": "National Tribune (WHO release)",
+      "url": "https://www.nationaltribune.com.au/who-issues-updated-ebola-response-recommendations-calling-for-improved-security-and-accelerated-research/"
+    },
+    {
+      "title": "Ebolaepidemien: Det haster med vaksiner",
+      "publisher": "Norsk Helseinformatikk, 3 December 2026",
+      "url": "https://nhi.no/for-helsepersonell/fra-vitenskapen/ebolaepidemien-det-haster-med-vaksiner"
+    },
+    {
+      "title": "Experts convened by WHO advise on candidate treatments and vaccines for Ebola disease caused by Bundibugyo virus",
+      "publisher": "WHO, 28 May 2026",
+      "url": "https://who.int/news/item/28-05-2026-experts-convened-by-who-advise-on-candidate-treatments-and-vaccines-for-ebola-disease-caused-by-bundibugyo-virus"
+    }
+  ]
+}

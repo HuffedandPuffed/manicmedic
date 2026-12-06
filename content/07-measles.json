@@ -1,0 +1,46 @@
+{
+  "slug": "measles-surge-2026-americas-bangladesh-guatemala",
+  "rank": 3,
+  "date": "2026-12-06",
+  "category": "global-health",
+  "title": "Measles is surging in 2026: what the numbers show from the Americas to Bangladesh",
+  "seo_title": "Measles surge 2026: cases in the Americas and Asia",
+  "description": "Measles is rising worldwide in 2026, with the Americas at their highest since 2004 and deadly outbreaks in Bangladesh and Guatemala.",
+  "standfirst": "Measles cases are rising around the world in 2026. WHO data cited by the Pan American Health Organization shows a 12% increase on last year by July, the Americas are at their highest level in more than two decades, and large outbreaks have hit Bangladesh and Guatemala.",
+  "points": [
+    "WHO data: 186,168 measles cases reported worldwide by July 2026, 12% more than in the same period of 2025.",
+    "Americas: confirmed cases in 2026 are the highest recorded in the region since 2004, according to a PAHO epidemiological alert issued on 8 August.",
+    "United States: the outbreak is its worst in more than three decades, with over 5,400 cases this year, according to a 28 November report.",
+    "Guatemala: an outbreak that began in December 2025 reached 5,297 cases including four deaths, all in infants too young to have completed their vaccine schedule. Weekly cases were reported to be falling sharply.",
+    "Bangladesh: WHO reported 19,161 suspected and 2,897 laboratory-confirmed cases between 15 March and 14 April 2026, including 166 measles-related deaths. A targeted vaccination campaign began on 5 April."
+  ],
+  "body": [
+    "Measles is among the most contagious diseases known, so even small gaps in vaccination coverage can sustain outbreaks. PAHO's alert urged countries to strengthen vaccination, surveillance and rapid outbreak response, and said every outbreak exposes immunity gaps, particularly among children, under-vaccinated communities and people with limited access to health services.",
+    "The Guatemala deaths show who carries the risk. Babies are too young to be fully protected, so they depend on high vaccination coverage in the people around them.",
+    "Figures in this story come from different agencies and dates. Surveillance counts are provisional and can be revised, and definitions of an outbreak vary between countries."
+  ],
+  "matters": "Measles is preventable. The countries seeing the largest outbreaks are those where vaccination has slipped or services have been interrupted.",
+  "note": "Summarised from PAHO, WHO and news reports. The Guatemala figures come from a CIDRAP report whose date was not confirmed. Counts are provisional.",
+  "sources": [
+    {
+      "title": "PAHO urges countries to strengthen vaccination and surveillance amid rising measles cases in the Americas",
+      "publisher": "PAHO, 8 August 2026",
+      "url": "https://www.paho.org/en/news/8-8-2026-paho-urges-countries-strengthen-vaccination-and-surveillance-amid-rising-measles"
+    },
+    {
+      "title": "WHO sounds alarm as measles fight falters",
+      "publisher": "The Star, 28 November 2026",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/who-sounds-alarm-as-measles-fight-falters"
+    },
+    {
+      "title": "Measles case counts mount in Utah, Arizona, while Bangladesh, Guatemala battle deadly outbreaks",
+      "publisher": "CIDRAP",
+      "url": "https://www.cidrap.umn.edu/measles/measles-case-counts-mount-utah-arizona-while-bangladesh-guatemala-battle-deadly-outbreaks"
+    },
+    {
+      "title": "Disease Outbreak News: Measles - Bangladesh",
+      "publisher": "WHO, 23 April 2026",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON598"
+    }
+  ]
+}

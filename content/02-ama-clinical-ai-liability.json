@@ -1,0 +1,52 @@
+{
+  "slug": "ama-clinical-ai-liability-who-is-responsible",
+  "rank": 4,
+  "date": "2026-12-06",
+  "category": "ai-in-medicine",
+  "title": "Who is responsible when clinical AI gets it wrong? The AMA sets out its position",
+  "seo_title": "Clinical AI liability: the AMA's position explained",
+  "description": "The AMA says liability for clinical AI errors should follow control: physicians, developers and the organisations that deploy the tools each carry part.",
+  "standfirst": "The American Medical Association says responsibility for harm from clinical AI should be shared according to who can actually prevent it. Physicians answer for the judgement they can meaningfully exercise, developers for how the tools are built, and health organisations for choosing, training and monitoring them.",
+  "points": [
+    "The AMA Center for Digital Health and AI published an issue brief on liability for clinical AI in October 2026.",
+    "It describes distinct responsibilities for physicians, developers and the organisations that deploy AI tools.",
+    "The AMA's concern is that physicians are being treated as a safety net for AI failures they may not be able to see or control.",
+    "In mid-November the AMA also called for federal and state legislation to protect physicians when an AI product harms a patient despite being used as intended.",
+    "The brief covers AI inside clinician-directed care. It does not address AI used directly by patients."
+  ],
+  "body": [
+    "The brief says existing liability frameworks were not designed for technology where physicians, developers and health organisations each hold a different level of control. As a result, physicians may face liability for risks they cannot reasonably prevent, while patients may struggle to get a remedy when AI causes harm.",
+    "The AMA's head of digital health and AI, Jennifer Goldsack, told Healthcare Dive that physicians are being asked to guard against clinical AI failures and may be held accountable for risks they cannot control and, in some cases, cannot identify.",
+    "Axios reported that legal and medical experts point to the risk of triage errors, where an AI system processing histories, vital signs and imaging misjudges the severity of a case without the attending clinician knowing.",
+    "This is a United States position paper, but the underlying question applies wherever AI is used in care: when a tool shapes a decision, who answers for the outcome?"
+  ],
+  "matters": "Ambulance services are adopting decision-support, documentation and triage tools too. The same accountability questions will arrive there.",
+  "note": "Summarised from the AMA's web pages and press release, trade press coverage and Axios. The full issue brief was not read in detail.",
+  "sources": [
+    {
+      "title": "AI vendors, health systems join physicians in liability for clinical AI",
+      "publisher": "Healthcare Dive",
+      "url": "https://www.healthcaredive.com/news/ai-vendors-health-systems-join-physicians-in-liability-for-clinical-ai/873492/"
+    },
+    {
+      "title": "Doctors want liability shield from AI mistakes",
+      "publisher": "Axios, 13 November 2026",
+      "url": "https://axios.com/2026/11/13/doctors-ai-mistakes-liability-shield"
+    },
+    {
+      "title": "Liability for clinical AI",
+      "publisher": "American Medical Association",
+      "url": "https://www.ama-assn.org/practice-management/digital-health/liability-clinical-ai"
+    },
+    {
+      "title": "AMA advances framework for clinical AI liability",
+      "publisher": "American Medical Association (press release)",
+      "url": "https://www.ama-assn.org/press-center/ama-press-releases/ama-advances-framework-clinical-ai-liability"
+    },
+    {
+      "title": "Issue Brief: Liability for Clinical AI, October 2026",
+      "publisher": "American Medical Association (PDF)",
+      "url": "https://www.ama-assn.org/system/files/liability-clinical-ai-issue-brief.pdf"
+    }
+  ]
+}
