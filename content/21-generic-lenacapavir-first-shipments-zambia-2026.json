@@ -1,0 +1,66 @@
+{
+  "slug": "generic-lenacapavir-first-shipments-zambia-2026",
+  "rank": 1,
+  "date": "2026-12-07",
+  "category": "drugs-devices",
+  "title": "First generic lenacapavir shipments reach Africa, with WHO expecting about US$55 per person",
+  "seo_title": "Generic lenacapavir arrives in Zambia: HIV prevention shots",
+  "description": "First generic lenacapavir for HIV prevention reached Zambia on 25 November 2026; WHO expects about US$55 per person in low- and middle-income countries.",
+  "standfirst": "The first generic supplies of the twice-yearly HIV prevention injection arrived in Zambia on 25 November 2026, about a year after the branded product reached sub-Saharan Africa.",
+  "points": [
+    "The Global Fund says first deliveries of generic lenacapavir arrived in Zambia on 25 November 2026, with Uganda expected in the coming days and a further shipment to Zimbabwe in early 2027.",
+    "The Global Fund reports more than 189,000 people have had a first dose across early-adopter countries; it counts 10 such countries, while WHO's page says 9.",
+    "The Global Fund expects 24 countries to have received lenacapavir by the end of 2026 and plans to deliver four times as much in 2027 as in 2026.",
+    "WHO says generics are expected to cost around US$55 per person in eligible low- and middle-income countries, against an introductory annual US price of US$28,000.",
+    "The Global Fund and the US government aim to reach at least 3 million people by the end of 2028."
+  ],
+  "body": [
+    "Lenacapavir is a twice-yearly injection used as pre-exposure prophylaxis (PrEP) to prevent HIV. The Global Fund announced on 25 November 2026 that the first generic supply had arrived in Zambia, made possible by Gilead's voluntary licences to generic manufacturers and early funding from the Gates Foundation and Unitaid. Reuters, reporting the same announcement, says demand has outstripped supply and that substantial generic shipments to more countries are expected in the first quarter of 2027.",
+    "WHO's 30 November 2026 update gives the price expectation: around US$55 per person, covering the injectable doses (US$40) and oral loading doses. The page does not say whether that is per year, so treat it as an expectation rather than a contract price. WHO also forecasts demand for injectable HIV prevention could reach 10.5 million person-years a year by 2030 across 118 low- and middle-income countries.",
+    "The regulatory groundwork was laid in 2025. A WHO release from December 2025 records that WHO prequalified the branded product on 6 October 2025, South Africa's regulator approved it on 27 October 2025, and Zambia's regulator approved it on 4 November 2025 after 12 working days using WHO's collaborative registration procedure. Zimbabwe's regulator finished its review in 18 working days.",
+    "Supply is only one barrier. In an opinion piece published on 25 November 2026, the Global Fund's executive director Peter Sands wrote that external HIV financing fell by 18% in 2025, citing UNAIDS, and that more supply alone will not be enough to reach the people who could benefit most. That is an advocacy piece, not a study, so it is used here for context only."
+  ],
+  "matters": "For nurses, pharmacists, sexual health clinicians and regulators in sub-Saharan Africa, cheaper generics change what a PrEP programme can afford. For everyone else, it is a live test of how fast a new medicine can move from approval in rich countries to routine use where HIV burden is highest.",
+  "note": "Read in full: the Global Fund news release (25 Nov 2026), the WHO news item (30 Nov 2026), the Global Fund opinion piece (25 Nov 2026), the TimesLIVE/Reuters report (25 Nov 2026) and the WHO release on Zambia and Zimbabwe approvals (1 Dec 2025). Some pages were served as stored copies. Not read: an aidsmap article on doses given (the page could not be fetched). Not found on any page: names of the generic manufacturers, the number of generic doses shipped, the names of the 9 or 10 early-adopter countries, and a funding gap figure. The Global Fund and WHO disagree on the number of early-adopter countries (10 versus 9).",
+  "sources": [
+    {
+      "title": "First Deliveries of Generic Lenacapavir for HIV Prevention Arrive in Countries",
+      "publisher": "The Global Fund, 25 November 2026",
+      "url": "https://www.theglobalfund.org/en/news/2026/2026-11-25-first-deliveries-generic-lenacapavir-hiv-prevention-arrive/"
+    },
+    {
+      "title": "WHO calls for equitable access to HIV services and innovations to end AIDS",
+      "publisher": "WHO, 30 November 2026",
+      "url": "https://www.who.int/news/item/30-11-2026-who-calls-for-equitable-access-to-hiv-services-and-innovations-to-end-aids"
+    },
+    {
+      "title": "First generic HIV drug shipments arrive in Africa, Global Fund says",
+      "publisher": "TimesLIVE (Reuters), 25 November 2026",
+      "url": "https://www.timeslive.co.za/news/africa/2026-11-25-first-generic-hiv-drug-shipments-arrive-in-africa-global-fund-says-2/"
+    },
+    {
+      "title": "Lenacapavir approved in Zambia and Zimbabwe in record time through WHO Collaborative Registration Procedure",
+      "publisher": "WHO, 1 December 2025",
+      "url": "https://www.who.int/news/item/01-12-2025-lenacapavir-approved-in-zambia-and-zimbabwe-in-record-time-through-who-collaborative-registration-procedure"
+    },
+    {
+      "title": "Generic Lenacapavir Could Transform HIV Prevention. Now We Must Deliver It to Those Who Need It Most",
+      "publisher": "The Global Fund (opinion), 25 November 2026",
+      "url": "https://www.theglobalfund.org/en/opinion/2026/2026-11-25-generic-lenacapavir-transform-hiv-prevention-deliver-those-need-most/"
+    }
+  ],
+  "tags": [
+    "HIV",
+    "lenacapavir",
+    "PrEP",
+    "Zambia",
+    "Uganda",
+    "Zimbabwe",
+    "Africa",
+    "Global Fund",
+    "pharmacists",
+    "nurses",
+    "regulators",
+    "sexual health"
+  ]
+}
