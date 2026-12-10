@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://manicmedic.com/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/topics/</loc>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://manicmedic.com/category/newborn/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/category/womens-health/</loc>
@@ -86,7 +86,15 @@
   </url>
   <url>
     <loc>https://manicmedic.com/category/dentistry/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/news/africa-primary-care-oral-health-kenya-tanzania-zambia-2026/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/news/paho-preterm-discharge-interview-essential-newborn-care-spanish-2026/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/news/generic-lenacapavir-first-shipments-zambia-2026/</loc>
@@ -181,15 +189,55 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://manicmedic.com/tag/uganda/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <loc>https://manicmedic.com/tag/dentistry/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/oral-health/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/zambia/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/tag/africa/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/who/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/public-oral-health/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/neonatal/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/preterm-birth/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/nicu/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/kangaroo-mother-care/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/tag/nurses/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/americas/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/uganda/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
@@ -207,10 +255,6 @@
   <url>
     <loc>https://manicmedic.com/tag/cancer-screening/</loc>
     <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://manicmedic.com/tag/who/</loc>
-    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/tag/global/</loc>

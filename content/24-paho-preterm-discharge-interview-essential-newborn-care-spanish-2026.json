@@ -1,0 +1,66 @@
+{
+  "slug": "paho-preterm-discharge-interview-essential-newborn-care-spanish-2026",
+  "rank": 2,
+  "date": "2026-12-10",
+  "category": "newborn",
+  "title": "PAHO sets out what families of preterm babies should be told before leaving the NICU, and releases newborn care training in Spanish",
+  "seo_title": "PAHO preterm baby discharge guidance and Spanish newborn care course",
+  "description": "PAHO's 2026 World Prematurity Day guidance lists what to tell families at NICU discharge, and its WHO newborn care course is now available in Spanish.",
+  "standfirst": "Two PAHO releases from 2026 cover the Americas: a discharge checklist for families of preterm babies and Spanish-language WHO Essential Newborn Care materials for midwives, nurses and doctors.",
+  "points": [
+    "PAHO's World Prematurity Day 2026 page says discharge is the start of a new stage of care, not the end, and offers a discharge interview guide for health teams and a take-home guide for families.",
+    "The guide covers feeding, kangaroo care, temperature, safe sleep, vaccination, smoke-free homes, medicines, stimulation, warning signs and a follow-up plan.",
+    "It gives a first check-up 3 to 5 days after discharge and follow-up for at-risk infants to 24 months.",
+    "On 24 August 2026 PAHO announced WHO's Essential Newborn Care course materials in Spanish, for midwives, nurses, general practitioners, paediatricians and obstetricians.",
+    "PAHO says more than three-quarters of preterm babies can be saved through essential care, but the page does not name a source."
+  ],
+  "body": [
+    "PAHO's World Prematurity Day 2026 campaign page says that around 15 million babies, or 1 in 10 births worldwide, are born preterm, and that care does not end when a baby leaves the NICU. It does not give a source for the figure or any regional breakdown. A 2024 PAHO story, which is older, put the figure at nearly 1 in 10 babies in the Americas, or over a million newborns each year.",
+    "The practical content is in PAHO's \"Guidelines for the discharge interview with families of preterm neonates\", a short PDF for health teams that does not replace clinical assessment. It lists the topics to cover with the family: feeding and continued breastfeeding, skin-to-skin care, temperature and bathing, safe sleep positions, immunisation, a smoke-free home, prescribed medicines and supplements, interaction and stimulation, special care for that baby, warning signs and where to go, and a follow-up plan. A family handout titled \"We're going home!\" is included. The document gives a first check-up 3 to 5 days after discharge and a follow-up schedule for at-risk infants under 2 years, with screening items such as retinopathy of prematurity, hearing and congenital heart disease checks. The schedule grid did not extract cleanly, so check exact timings against the PDF.",
+    "Separately, a PAHO news item dated 24 August 2026 (posted 31 August) says WHO's Essential Newborn Care course is now available in Spanish, with French to follow. The course merges Helping Babies Breathe, Essential Care for Every Baby and Essential Care for Small Babies. It has two parts: ENC 1 covers birth to 60 minutes of life and ENC 2 covers care from 60 to 90 minutes onwards. The package includes action plans, flipcharts, provider guides and simulation practice cards. WHO's own page for the second edition, featured on 4 November 2025, says it is for all health workers who care for newborns, can be taught over one to three days or spread across weeks or months, and includes modules on special care of small newborns and discharge and follow-up.",
+    "What the pages do not show: PAHO does not say which countries have adopted either resource, and neither page offers outcome data."
+  ],
+  "matters": "For neonatal and postnatal nurses, midwives, paediatricians and community health workers in Spanish-speaking settings, these are free practical tools. The discharge list is a ready structure for the conversation that often gets squeezed on the day a baby goes home, and the Spanish course removes a language barrier to training.",
+  "note": "Read in full: PAHO's World Prematurity Day 2026 campaign page; PAHO's \"Guidelines for the discharge interview with families of preterm neonates\" PDF; PAHO's news item on the Spanish materials (dated 24 August 2026); WHO's Essential Newborn Care course page; and a 2024 PAHO story. The PAHO and WHO sources are not fully independent, as PAHO is WHO's regional office for the Americas, and I found no independent evaluation. The WHO page does not mention Spanish. Not verified: the 15 million and 1 in 10 figures (unsourced on the PAHO page), the claim that more than three-quarters of preterm babies can be saved through essential care (unsourced), the campaign page's publication date (not stated) and the PDF's issue date (none in the document; November 2026 appears only in its web address), and the follow-up schedule grid, which did not extract cleanly. I did not read the 2021 PAHO follow-up guideline that the PDF cites, or the Spanish course materials themselves. The 2024 story gives World Prematurity Day as 17 November and the 2026 page gives 15 November; I could not reconcile this.",
+  "sources": [
+    {
+      "title": "World Prematurity Day 2026",
+      "publisher": "PAHO/WHO",
+      "url": "https://www.paho.org/en/campaigns/world-prematurity-day-2026"
+    },
+    {
+      "title": "Guidelines for the discharge interview with families of preterm neonates",
+      "publisher": "PAHO/WHO (PDF, no issue date)",
+      "url": "https://www.paho.org/sites/default/files/2026/11/eng-guidelines-preterm-neonates-final.pdf"
+    },
+    {
+      "title": "PAHO makes new materials available in Spanish to strengthen essential newborn care",
+      "publisher": "PAHO/WHO, 24 August 2026",
+      "url": "https://www.paho.org/en/news/31-8-2026-paho-makes-new-materials-available-spanish-strengthen-essential-newborn-care"
+    },
+    {
+      "title": "Essential Newborn Care Course, second edition",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/tools/essential-newborn-care-training-course"
+    },
+    {
+      "title": "World Prematurity Day: protecting lives and ensuring quality neonatal care for all",
+      "publisher": "PAHO/WHO, November 2024",
+      "url": "https://www.paho.org/en/stories/world-prematurity-day-protecting-lives-and-ensuring-quality-neonatal-care-all"
+    }
+  ],
+  "tags": [
+    "neonatal",
+    "preterm birth",
+    "NICU",
+    "discharge planning",
+    "kangaroo mother care",
+    "midwives",
+    "nurses",
+    "paediatricians",
+    "Latin America",
+    "Americas",
+    "PAHO",
+    "WHO"
+  ]
+}
