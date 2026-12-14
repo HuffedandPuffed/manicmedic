@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://manicmedic.com/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/topics/</loc>
@@ -70,7 +70,7 @@
   </url>
   <url>
     <loc>https://manicmedic.com/category/palliative/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/category/allied-health/</loc>
@@ -78,7 +78,7 @@
   </url>
   <url>
     <loc>https://manicmedic.com/category/nursing/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/category/imaging/</loc>
@@ -87,6 +87,14 @@
   <url>
     <loc>https://manicmedic.com/category/dentistry/</loc>
     <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/news/palliative-care-atlas-africa-uganda-morphine-gaps-2025/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/news/pacific-nurses-labour-mobility-aged-care-health-workforce-2025/</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/news/africa-primary-care-oral-health-kenya-tanzania-zambia-2026/</loc>
@@ -189,6 +197,70 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
+    <loc>https://manicmedic.com/tag/palliative-care/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/end-of-life/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/africa/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/uganda/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/kenya/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/paediatric-palliative-care/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/nurses/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/pharmacists/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/community-health-workers/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/who/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/nursing/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/midwifery/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/aged-care/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/workforce/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/australia/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/new-zealand/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://manicmedic.com/tag/dentistry/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
@@ -198,14 +270,6 @@
   </url>
   <url>
     <loc>https://manicmedic.com/tag/zambia/</loc>
-    <lastmod>2026-12-10</lastmod>
-  </url>
-  <url>
-    <loc>https://manicmedic.com/tag/africa/</loc>
-    <lastmod>2026-12-10</lastmod>
-  </url>
-  <url>
-    <loc>https://manicmedic.com/tag/who/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
@@ -229,16 +293,8 @@
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://manicmedic.com/tag/nurses/</loc>
-    <lastmod>2026-12-10</lastmod>
-  </url>
-  <url>
     <loc>https://manicmedic.com/tag/americas/</loc>
     <lastmod>2026-12-10</lastmod>
-  </url>
-  <url>
-    <loc>https://manicmedic.com/tag/uganda/</loc>
-    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/tag/vaccination/</loc>
@@ -274,10 +330,6 @@
   </url>
   <url>
     <loc>https://manicmedic.com/tag/ai/</loc>
-    <lastmod>2026-12-06</lastmod>
-  </url>
-  <url>
-    <loc>https://manicmedic.com/tag/midwifery/</loc>
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
