@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://manicmedic.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/topics/</loc>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://manicmedic.com/category/ageing/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/category/palliative/</loc>
@@ -82,11 +82,19 @@
   </url>
   <url>
     <loc>https://manicmedic.com/category/imaging/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/category/dentistry/</loc>
     <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/news/ethiopia-ultrasound-probe-disinfection-radiologists-survey-2026/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/news/paho-long-term-care-americas-older-people-caregivers-2026/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/news/palliative-care-atlas-africa-uganda-morphine-gaps-2025/</loc>
@@ -197,15 +205,47 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
+    <loc>https://manicmedic.com/tag/radiology/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/sonography/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/ultrasound/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/africa/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/aged-care/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/older-people/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/latin-america/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/paho/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/nursing/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://manicmedic.com/tag/palliative-care/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/tag/end-of-life/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://manicmedic.com/tag/africa/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
@@ -237,15 +277,7 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://manicmedic.com/tag/nursing/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
     <loc>https://manicmedic.com/tag/midwifery/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://manicmedic.com/tag/aged-care/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>

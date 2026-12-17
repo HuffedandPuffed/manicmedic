@@ -1,0 +1,56 @@
+{
+  "slug": "paho-long-term-care-americas-older-people-caregivers-2026",
+  "rank": 2,
+  "date": "2026-12-17",
+  "category": "ageing",
+  "title": "Latin America and the Caribbean: PAHO says about 8 million older people need daily support, and most care falls to women in families",
+  "seo_title": "PAHO long-term care: older people and unpaid carers in Latin America",
+  "description": "PAHO estimates 14.4% of people 65+ in Latin America and the Caribbean need long-term care; only 15 of 35 member states report a public system.",
+  "standfirst": "Two PAHO releases from 2026 describe a region where need for long-term care is rising while formal, publicly funded systems are scarce. Families, mostly women, provide most of the care.",
+  "points": [
+    "PAHO estimates that about 14.4% of people aged 65 and over in Latin America and the Caribbean, around 8 million, need long-term care, rising to 16% by 2050.",
+    "PAHO says nearly 70% of long-term care in the region is provided by women in the family, often unpaid.",
+    "A PAHO release of 28 October 2026 says only 15 of its 35 member states report a formal, publicly funded long-term care system.",
+    "Only 7 of 27 countries answering a separate question reported legal recognition and support entitlements for informal caregivers.",
+    "The same PAHO release says the brief estimates informal long-term care to be worth between 0.8% and 4.9% of annual GDP."
+  ],
+  "body": [
+    "On 15 April 2026 the Pan American Health Organization launched a series of policy briefs on long-term care for Latin America and the Caribbean. The release estimates that 14.4% of people aged 65 and older, around 8 million, need support with basic daily activities, and that the figure will reach 16% by 2050. It says nearly 70% of care in the region is provided by women in the family, often without pay or adequate support. The release does not name the underlying data source for these estimates.",
+    "The first three briefs, developed with the International Labour Organization and the Inter-American Development Bank, cover person-centred care, the rights and needs of paid and unpaid caregivers, and governance and financing. PAHO recommends that care be delivered mainly in homes and communities rather than institutions, and names limited service coverage, shortages and undervaluation of the care workforce, and poor data as the main problems.",
+    "A second release, on 28 October 2026, draws on the joint PAHO and IDB brief on governance and financing. It says 306 million people in the Americas, more than one in four residents, will be aged 60 or older by 2050, though it does not name the source of that projection. According to PAHO's survey data as reported, only 15 of its 35 member states have a formal, publicly funded long-term care system, and just seven of 27 countries answering a separate question recognised informal caregivers in law and entitled them to support. The brief estimates informal care at between 0.8% and 4.9% of annual GDP. The release also notes that 88% of countries responding to a UN Decade of Healthy Ageing midterm review reported including long-term care in national legislation, plans or policies, up from 61% in 2020. It points to Uruguay's National Integrated Care System, established in 2015, as an example of coordinated assessment, income-linked co-payments, quality standards and caregiver training.",
+    "The two releases use different geographic scopes, the Americas in one and Latin America and the Caribbean in the other, so their numbers should not be compared directly. A third source, the OECD, IDB and World Bank report Health at a Glance: Latin America and the Caribbean 2026, covers 33 countries and was published in late September 2026; I could only read parts of it, so I have not relied on its figures here."
+  ],
+  "matters": "For nurses, carers, physiotherapists, occupational therapists, paramedics and GPs working with older people in the region, the picture is of a workforce and funding gap that families fill unpaid. PAHO's recommendations point towards training and recognising caregivers and linking health and social services, but the underlying survey data was not available to check.",
+  "note": "Read in full: the two PAHO news releases (15 April 2026 and 28 October 2026), including their stated figures and recommendations. Partly read: the OECD landing page for Health at a Glance: Latin America and the Caribbean 2026 (publication metadata, third edition, prepared with the IDB and World Bank, 33 countries) and a section on life expectancy at 60; the figures I received for that report came partly from a machine-generated summary rather than verbatim text, so I have not used them. Not read: the OECD PDF (access failed), the PAHO and IDB policy briefs themselves, and the data behind PAHO's estimates. The PAHO releases do not name sources for the 14.4%, 16%, nearly 70% and 306 million figures, so they are PAHO's own statements and I could not verify them independently. The two PAHO releases are from the same organisation, so they are not fully independent of each other. I did not check the 2025 UN Decade of Healthy Ageing midterm review. The OECD publication date appeared as 28 September in the page metadata and 29 September in the page text.",
+  "sources": [
+    {
+      "title": "PAHO launches new policy guidance to strengthen long-term care in Latin America and the Caribbean",
+      "publisher": "Pan American Health Organization, 15 April 2026",
+      "url": "https://www.paho.org/en/news/15-4-2026-paho-launches-new-policy-guidance-strengthen-long-term-care-latin-america-and"
+    },
+    {
+      "title": "Americas face growing need for long-term care as populations age",
+      "publisher": "Pan American Health Organization, 28 October 2026",
+      "url": "https://www.paho.org/en/news/28-10-2026-americas-face-growing-need-long-term-care-populations-age"
+    },
+    {
+      "title": "Health at a Glance: Latin America and the Caribbean 2026 (landing page, partly read)",
+      "publisher": "OECD Publishing with the IDB and World Bank, September 2026",
+      "url": "https://www.oecd.org/en/publications/health-at-a-glance-latin-america-and-the-caribbean-2026_445b3259-en.html"
+    }
+  ],
+  "tags": [
+    "ageing",
+    "aged care",
+    "long-term care",
+    "older people",
+    "caregivers",
+    "Latin America",
+    "Caribbean",
+    "PAHO",
+    "Uruguay",
+    "nursing",
+    "allied health",
+    "community care"
+  ]
+}
