@@ -1,0 +1,60 @@
+{
+ "slug": "paros-asia-cardiac-arrest-bystander-cpr-registry-2026",
+ "rank": 1,
+ "date": "2026-12-21",
+ "category": "prehospital",
+ "title": "Asia's cardiac arrest registry: bystander CPR ranges from under 5% to nearly half, depending on where you live",
+ "seo_title": "PAROS: bystander CPR gaps across Asia's cardiac arrest registry",
+ "description": "PAROS tracks cardiac arrests across 15 Asian countries. Its papers show bystander CPR from 4.7% to 49.1% by site, and 22.1% in Vietnam.",
+ "standfirst": "A 2025 overview of the Pan-Asian Resuscitation Outcomes Study describes Asia's largest cardiac arrest registry. Earlier papers from the same network show how far bystander CPR varies between and within countries.",
+ "points": [
+  "The overview says PAROS has involved more than 40 sites in 15 countries and captured more than 200,000 out-of-hospital cardiac arrests since it was established in 2010.",
+  "In a 2022 PAROS analysis of 56,192 adult cases, 36.2% received layperson bystander CPR, from 49.1% in Korea sites to 4.7% in the UAE site and 6.5% in China's Zhejiang site.",
+  "That analysis found no bystander CPR at all among 2,006 cases from India's Telangana site, which the authors call a pronounced bias.",
+  "A 2024 Vietnam study using PAROS data found bystander CPR in only 22.1% of 521 adult arrests, and good neurological survival of 12.2% with it against 4.7% without.",
+  "The 2022 analysis found women were less likely than men to receive bystander CPR in public places but more likely at home."
+ ],
+ "body": [
+  "The Pan-Asian Resuscitation Outcomes Study, known as PAROS, is a prospective international registry of out-of-hospital cardiac arrest. An overview by Andrew Ho, Sang Do Shin and Marcus Ong, dated 2 December 2025 on its PubMed Central page, says it was established in 2010 and has involved more than 40 sites in 15 countries, with more than 200,000 cases. It describes survival to hospital discharge and to 30 days as the primary outcomes, says the network has published more than 100 peer-reviewed studies, and calls low bystander CPR rates a gap the registry helped identify. The overview is a perspective, not a results paper, and reports no survival or CPR figures of its own.",
+  "Those figures come from papers by the network. A 2022 analysis covered 207,450 PAROS arrests from 2009 to 2018 and kept 56,192 adults with a non-traumatic arrest, ambulance transport and a usable location. Layperson bystander CPR was recorded in 36.2% of them, and survival to discharge or day 30 was 6.5%. By site, bystander CPR ranged from 49.1% in Korea and 43.4% in Singapore to 18.6% in Thailand, 6.5% in China's Zhejiang province and 4.7% in Dubai. Bystander CPR was linked to higher odds of survival (odds ratio 1.52, or 1.32 after adjusting for first heart rhythm). The authors note that over 72% of cases were excluded for missing data and that results may not represent whole countries.",
+  "A 2024 paper in the Western Journal of Emergency Medicine used PAROS data from three tertiary hospitals in Hanoi, Hue and Ho Chi Minh City, covering 2014 to 2018. Of 521 adults, 22.1% received bystander CPR. Return of circulation at the scene or on the way was 35.7% with bystander CPR and 14.0% without, and good neurological survival was 12.2% against 4.7% (adjusted odds ratio 3.6). It is a retrospective study of hospital-treated patients, so people who died in the field are missing. The overview names data fragmentation between ambulance and hospital systems, uneven funding and varying privacy law as continuing limits."
+ ],
+ "matters": "For paramedics, dispatchers and first responders, the registry shows the same intervention, bystander CPR, reaching very different shares of patients depending on place. Local training, dispatcher-assisted CPR and data linkage between ambulance and hospital records are the levers the network points to, though these papers do not test them.",
+ "note": "Read in full: the PAROS overview (PubMed Central copy, dated 2 December 2025), which has no outcome figures, and the 2022 PAROS gender disparities paper (full text; its journal name is not stated on the page, the DOI suggests EClinicalMedicine, which I have not confirmed). Partly read: the 2024 Vietnam paper, where about 39,900 of roughly 128,500 characters were read verbatim; the figures quoted here (22.1%, 35.7% vs 14.0%, 12.2% vs 4.7%, odds ratio 3.6) were in the verbatim section, but its limitations and AED figures rest on a machine summary and I have not used them. Not read: the PAROS network's other 100-plus papers, any 2026 PAROS results, and the comparison paper on Japan and South Korea emergency medical governance (the page could not be fetched). All three sources come from the same research network, so they are not independent of each other, and the data are from 2009 to 2018, so they may not reflect current practice. The overview is a year old; I did not find a fresher primary source. I did not verify the overview's journal.",
+ "sources": [
+  {
+   "title": "Pan-Asian Resuscitation Outcomes Study (PAROS): A Living Population Laboratory Transforming Resuscitation Science Across Asia",
+   "publisher": "Ho, Shin and Ong, via PubMed Central, 2 December 2025",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12802351/"
+  },
+  {
+   "title": "Gender disparities among adult recipients of layperson bystander cardiopulmonary resuscitation by location of cardiac arrest in Pan-Asian communities: A registry-based study",
+   "publisher": "PAROS Clinical Research Network, via PubMed Central, February 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8850341"
+  },
+  {
+   "title": "Impact of Bystander Cardiopulmonary Resuscitation on Out-of-Hospital Cardiac Arrest Outcome in Vietnam",
+   "publisher": "Western Journal of Emergency Medicine, June 2024",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11254151"
+  }
+ ],
+ "tags": [
+  "prehospital",
+  "cardiac arrest",
+  "out-of-hospital cardiac arrest",
+  "bystander CPR",
+  "resuscitation",
+  "registry",
+  "paramedics",
+  "dispatchers",
+  "emergency medical services",
+  "Asia",
+  "Vietnam",
+  "Singapore",
+  "Korea",
+  "Japan",
+  "Thailand",
+  "India",
+  "PAROS"
+ ]
+}

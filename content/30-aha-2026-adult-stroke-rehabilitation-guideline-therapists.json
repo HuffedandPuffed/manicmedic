@@ -1,0 +1,61 @@
+{
+ "slug": "aha-2026-adult-stroke-rehabilitation-guideline-therapists",
+ "rank": 2,
+ "date": "2026-12-21",
+ "category": "allied-health",
+ "title": "New stroke rehabilitation guideline: start early, screen for depression, and bring in the whole team and carers",
+ "seo_title": "2026 stroke rehabilitation guideline: what therapists need to know",
+ "description": "The AHA/ASA 2026 adult stroke rehabilitation guideline replaces the 2016 version, calling for early team-based rehab, mood screening and carer support.",
+ "standfirst": "The American Heart Association and American Stroke Association published an updated adult stroke rehabilitation guideline on 27 August 2026. Summaries agree on its direction but differ on early-activity details, so therapists should check the full text.",
+ "points": [
+  "The guideline was published in Stroke on 27 August 2026 and replaces the 2016 version, according to the AHA/ASA release.",
+  "The release says rehabilitation should begin in hospital once the person is stable, ideally within 48 hours, and that moderate to high-intensity exercise and task practice should not be done in the first 24 hours.",
+  "It calls for regular screening for depression and anxiety, and for including carers in planning, education and training.",
+  "Telehealth is described as playing a growing role, particularly when people cannot travel to a clinic.",
+  "The writing group was chaired by an occupational therapist and includes physical, occupational, speech-language and recreation therapy representatives."
+ ],
+ "body": [
+  "The 2026 Guideline for Adult Stroke Rehabilitation and Recovery was published online in Stroke on 27 August 2026 on behalf of the American Heart Association Stroke Council and the American Stroke Association. The AHA's news release says it replaces the 2016 guideline. The writing group was chaired by Lorie Gage Richards, an occupational therapist at the University of Utah, and includes clinicians from physical therapy, occupational therapy, speech-language pathology and recreation therapy, plus a stroke survivor representative. A summary in Practical Neurology says the evidence searches ran from June to October 2025 and recommendations were finalised by modified Delphi consensus.",
+  "The release says rehabilitation should start in hospital once the person is medically stable, ideally within 48 hours, and that moderate to high-intensity exercise and task practice should not be done in the first 24 hours. It calls for personalised care across physical, cognitive, communication and mental health needs, delivered by a coordinated team, with regular screening for depression and anxiety, carers included in planning and training, periodic reassessment as recovery can continue for months or years, and a growing role for telehealth. It cites about 2.7 million carers of stroke survivors in the United States.",
+  "The summaries are not identical on early activity. The AHA's professional page says moderate to high-intensity exercise and task practice should be performed after 24 hours, while Practical Neurology says graduated mobilisation should generally begin 24 to 48 hours after stroke and high-dose mobilisation in the first 24 hours should be avoided. These may describe different recommendations, and the guideline text would settle it. The AHA professional page also lists standardised outcome measures across body function, activity and participation, and notes that uncertainty remains about the best timing and dosing of therapy and that larger trials are needed. Practical Neurology adds a preference for inpatient rehabilitation over skilled nursing care for suitable patients, which reflects United States settings."
+ ],
+ "matters": "For physiotherapists, occupational therapists, speech pathologists, rehabilitation nurses and paramedics handing over stroke patients, the guideline backs early, team-based, personalised rehabilitation and routine mood screening. It is a United States guideline written around United States services, so local pathways and regulators in other countries may differ, and it does not settle therapy dose.",
+ "note": "Read in full: the AHA/ASA news release (27 August 2026), the AHA professional page 'Top Things to Know' (updated 27 August 2026), a Practical Neurology summary (displayed date 1 October 2026) and a Healio news report (27 August 2026), which I used only to cross-check. Not read: the guideline itself in Stroke (the fetch was not permitted), so I have not verified recommendation classes, levels of evidence, exact wording or the 24-hour and 48-hour timings against the original; neither the release nor the summaries state classes or levels. The sources are all derived from the same guideline, so they are not independent evidence of its content. The summaries differ on the 24-hour wording, as described above. The 2.7 million carers and the stroke statistics are from the AHA's own release and I did not check them against the original statistics report. I found no non-United States commentary.",
+ "sources": [
+  {
+   "title": "Stroke rehab should start early and address physical, cognitive and mental health",
+   "publisher": "American Heart Association newsroom, 27 August 2026",
+   "url": "https://newsroom.heart.org/news/stroke-rehab-should-start-early-and-address-physical-cognitive-and-mental-health"
+  },
+  {
+   "title": "Top Things to Know: 2026 Guideline for Adult Stroke Rehabilitation and Recovery",
+   "publisher": "American Heart Association professional pages, updated 27 August 2026",
+   "url": "https://professional.heart.org/en/science-news/2026-guideline-for-adult-stroke-rehabilitation-and-recovery/top-things-to-know"
+  },
+  {
+   "title": "AHA/ASA Updates Guidance for Adult Stroke Rehabilitation and Recovery",
+   "publisher": "Practical Neurology, 2026",
+   "url": "https://practicalneurology.com/news/ahaasa-updates-guidance-for-adult-stroke-rehabilitation-and-recovery/2488611/"
+  },
+  {
+   "title": "Stroke rehabilitation guidelines advise early treatment, multidisciplinary care",
+   "publisher": "Healio, 27 August 2026",
+   "url": "https://www.healio.com/news/neurology/20260827/stroke-rehabilitation-guidelines-advise-early-treatment-multidisciplinary-care"
+  }
+ ],
+ "tags": [
+  "allied health",
+  "stroke",
+  "stroke rehabilitation",
+  "guideline",
+  "physiotherapy",
+  "occupational therapy",
+  "speech pathology",
+  "rehabilitation nurses",
+  "carers",
+  "telehealth",
+  "depression",
+  "United States",
+  "AHA"
+ ]
+}
