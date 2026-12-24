@@ -1,0 +1,63 @@
+{
+ "slug": "asia-midwifery-workforce-shortage-unfpa-pmnch-2026",
+ "rank": 1,
+ "date": "2026-12-24",
+ "category": "pregnancy-obstetrics",
+ "title": "Asia's midwives: UNFPA finds shortages in at least five countries, as a global analysis puts the world's shortfall near 980,000",
+ "seo_title": "Midwife shortages in Asia: what UNFPA and PMNCH found",
+ "description": "UNFPA's 21-country review finds midwife shortages in at least five Asian countries; a PMNCH analysis puts the global gap near 980,000.",
+ "standfirst": "A UNFPA review of 21 countries in Asia and the Pacific and a separate global analysis released through PMNCH agree on the big picture: midwives can deliver most essential care, but the workforce falls short in places where it matters most. The two use different scopes, so their numbers do not line up neatly.",
+ "points": [
+  "UNFPA's State of Asia's Midwifery 2024 report (cover dated June 2025) covers 21 countries and finds needs-based midwife shortages in at least five: Lao PDR, Mongolia, Pakistan, Papua New Guinea and Timor-Leste, most severely in Pakistan and Papua New Guinea.",
+  "Midwife density in the report ranges from 42.9 per 10,000 population in DPRK to 1.4 per 10,000 in Papua New Guinea; Mongolia, Pakistan, Papua New Guinea and Viet Nam sit below the 2021 global average of 4.4.",
+  "Among 15 countries with comparable data, midwife numbers rose in nine since 2021, fell in four (Indonesia, Malaysia, Pakistan and the Philippines) and showed no significant change in two.",
+  "A PMNCH news item of 19 January 2026 reports an analysis of 181 countries finding a global shortfall of around 980,000 midwives, and a projected shortage of 690,000 to 830,000 by 2030 if current training continues.",
+  "UNFPA says Myanmar's midwife numbers fell by more than 41% between 2020 and 2023, and the regional report notes that Afghanistan has approved legislation banning women and girls from education, including midwifery."
+ ],
+ "body": [
+  "The UNFPA Asia-Pacific regional office commissioned the State of Asia's Midwifery 2024 report, whose cover is dated June 2025. It draws on a questionnaire completed by national stakeholders in 21 countries. Its executive summary identifies needs-based shortages of midwives in at least five countries, with the worst in Pakistan and Papua New Guinea, and says those two are also projected to have the biggest shortages in 2030. Midwife density varies enormously, from 42.9 per 10,000 people in DPRK to 1.4 in Papua New Guinea. Four countries are below the 2021 global average of 4.4 per 10,000.",
+  "The report also tracks change. Across 15 countries with comparable data, nine saw midwife numbers rise, four saw them fall and two showed no significant change. The report places Afghanistan's maternal mortality ratio at 521 per 100,000, which it describes as 2.6 times the global average of 197. It also records that Afghanistan's current legislation bans women and girls from education, including midwifery. In the Asia-Pacific region as a whole the report describes a 65% fall in maternal mortality, from 290 to 102 per 100,000, though the year range was cut off in the text I could read.",
+  "UNFPA's news item of 5 May 2026, written for the International Day of the Midwife, repeats the 65% reduction (given as covering 2000 to 2023), cites a 62% fall in neonatal mortality since 1990 and says Bangladesh recorded a 43% drop in maternal mortality in eight years. It adds that Myanmar's midwife numbers fell by more than 41% between 2020 and 2023. It also says midwives can deliver up to 90% of essential sexual and reproductive health services. These are UNFPA's own claims for midwives and are not independently tested in that piece.",
+  "A separate PMNCH news item, published 19 January 2026, summarises a global analysis covering 181 countries, which it says represent 82% of the world's women of reproductive age. It reports a shortfall of around 980,000 midwives and a projected 2030 shortage of between 690,000 and 830,000 if training continues as it is. It says Africa has nearly half of the global shortage. South-East Asia, it says, holds around 28% of the world's women of reproductive age but only a small share of the global shortage, while warning that rural gaps and weak data can hide local shortfalls. The PMNCH piece also claims that universal access to midwife-delivered care could prevent two-thirds of maternal and newborn deaths and stillbirths. That is the same estimate UNFPA's report attributes to a 2020 study.",
+  "The two sources use different country sets and regional definitions, so the Asia-Pacific figures should not be added to or compared directly with the global ones. The picture they share is that national or regional averages can mask severe local shortages, and that data on the midwifery workforce are patchy."
+ ],
+ "matters": "For midwives, nurses, obstetricians, students and workforce planners, the useful point is that shortage is not uniform: a region can look adequate overall while individual countries sit far below the global density benchmark. Anyone working with or recruiting from these countries should look at country-level data, not regional summaries.",
+ "note": "Read in full: the PMNCH news item of 19 January 2026 (as a stored copy retrieved 21 December 2026) and the UNFPA Asia-Pacific news item of 5 May 2026. Partly read: the UNFPA State of Asia's Midwifery 2024 report PDF; I read the cover, foreword, executive summary and start of chapter 1 verbatim, but did not read the country chapters, the back half of the report or the references. A machine-generated summary covered some middle sections, and I have not used its figures (including shortage head-counts for Pakistan and Papua New Guinea and neonatal and stillbirth rates). The year range for the 290 to 102 maternal mortality fall was cut off in the text I read; the 65% figure itself appears in both the report and the UNFPA news item. I also saw only the first part of a MIDIRS bibliography listing a February 2026 Women and Birth paper by Nove and colleagues on the report's policy implications, and did not read the paper. Not read: the study behind the PMNCH figures, because the ScienceDirect page was blocked in this run, so the 980,000 and 2030 projections rest on PMNCH's summary alone and I could not check them, or the study's methods or its authors. The UNFPA report and news item come from the same organisation, and PMNCH's summary does not name its analysis authors, so the sources are not fully independent. The Bangladesh figure is given as 43% in eight years on the UNFPA news page; I did not confirm the exact years from the report.",
+ "sources": [
+  {
+   "title": "State of Asia's Midwifery 2024 Report: Assessing Progress, Celebrating Success (partly read)",
+   "publisher": "UNFPA Asia and the Pacific Regional Office, June 2025",
+   "url": "https://asro.unfpa.org/sites/default/files/pub-pdf/2025-08/AP%20midwifery%20report%20UNFPA%20final%20310725.pdf"
+  },
+  {
+   "title": "The Evidence is Out: Why the World Needs One Million More Midwives",
+   "publisher": "PMNCH, 19 January 2026",
+   "url": "https://pmnch.who.int/news-and-events/news/item/19-01-2026-the-evidence-is-out-why-the-world-needs-one-million-more-midwives"
+  },
+  {
+   "title": "Five reasons investing in midwives is critical for Asia and the Pacific",
+   "publisher": "UNFPA Asia and the Pacific, 5 May 2026",
+   "url": "https://asro.unfpa.org/en/news/five-reasons-investing-midwives-critical-asia-and-pacific"
+  }
+ ],
+ "tags": [
+  "midwifery",
+  "obstetrics",
+  "maternal health",
+  "antenatal care",
+  "workforce",
+  "midwives",
+  "nurses",
+  "Asia",
+  "Asia-Pacific",
+  "South Asia",
+  "Pakistan",
+  "Papua New Guinea",
+  "Myanmar",
+  "Afghanistan",
+  "Bangladesh",
+  "UNFPA",
+  "PMNCH",
+  "Global"
+ ]
+}

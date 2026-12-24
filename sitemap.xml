@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://manicmedic.com/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/topics/</loc>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://manicmedic.com/category/prehospital/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/category/drugs-devices/</loc>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://manicmedic.com/category/pregnancy-obstetrics/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/category/newborn/</loc>
@@ -87,6 +87,14 @@
   <url>
     <loc>https://manicmedic.com/category/dentistry/</loc>
     <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/news/asia-midwifery-workforce-shortage-unfpa-pmnch-2026/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/news/india-prehospital-staff-experiences-gandhinagar-2026/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/news/ethiopia-ultrasound-probe-disinfection-radiologists-survey-2026/</loc>
@@ -205,6 +213,66 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
+    <loc>https://manicmedic.com/tag/midwifery/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/obstetrics/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/maternal-health/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/antenatal-care/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/workforce/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/midwives/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/nurses/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/asia/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/papua-new-guinea/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/global/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/paramedics/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/prehospital/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/emergency-medical-services/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/india/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://manicmedic.com/tag/digital-health/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
     <loc>https://manicmedic.com/tag/radiology/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
@@ -261,10 +329,6 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://manicmedic.com/tag/nurses/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
     <loc>https://manicmedic.com/tag/pharmacists/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -274,14 +338,6 @@
   </url>
   <url>
     <loc>https://manicmedic.com/tag/who/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://manicmedic.com/tag/midwifery/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://manicmedic.com/tag/workforce/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
@@ -343,10 +399,6 @@
   <url>
     <loc>https://manicmedic.com/tag/cancer-screening/</loc>
     <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://manicmedic.com/tag/global/</loc>
-    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://manicmedic.com/tag/united-kingdom/</loc>

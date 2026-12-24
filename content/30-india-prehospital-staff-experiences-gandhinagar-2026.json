@@ -1,0 +1,57 @@
+{
+ "slug": "india-prehospital-staff-experiences-gandhinagar-2026",
+ "rank": 2,
+ "date": "2026-12-24",
+ "category": "prehospital",
+ "title": "What ambulance staff in Gandhinagar, India, say about their work: a 23-person interview study on technology, training and care",
+ "seo_title": "Prehospital care in India: ambulance staff interviews",
+ "description": "A 23-person interview study of ambulance staff in Gandhinagar, India, finds scope for tech, bystander guidance and training; evidence is limited.",
+ "standfirst": "A qualitative study of EMS staff in one Indian city asks what frontline crews think of their work and where technology could help. It is small and read here only through its abstract, so it adds colour rather than proof.",
+ "points": [
+  "The study interviewed 23 ambulance drivers, emergency medical technicians, paramedics and first-aiders from government, non-governmental and private organisations in Gandhinagar, India.",
+  "Staff were recruited by purposive and snowball sampling and interviewed online; the researchers used reflexive thematic analysis with NVivo.",
+  "Four main themes emerged: job satisfaction and challenges, attitudes and emotions, technological factors, and efficiency and caring.",
+  "The abstract points to technology for citizen awareness and training, support for relatives, safe guidance for bystanders and digitalisation of prehospital care.",
+  "A November 2025 commentary summarises an earlier review of Mongolian research that found inconsistent training protocols and governance gaps in prehospital care."
+ ],
+ "body": [
+  "A study listed under the DOI 10.1155/emmi/4265123 and, according to a citation on another page, published in Emergency Medicine International on 30 October 2026, looks at how prehospital staff in India experience their work. The authors are Vipul Vinzuda, Niall Deloughry, Linda Shore and Leonard O'Sullivan. It was framed around the EMS Agenda 2050 principles and set in Gandhinagar, which the abstract describes as a future smart city. I could read only an abstract page, not the full paper, so affiliations, the full methods and the detailed findings are unchecked.",
+  "According to that abstract, the team interviewed 23 people online using semistructured questions: ambulance drivers, emergency medical technicians, paramedics and first-aiders from government, non-governmental and private organisations. Participants were found by purposive and snowball sampling, and the analysis was reflexive thematic analysis. Four main themes are reported: job satisfaction and challenges, attitudes and emotions, technological factors, and efficiency and caring. The authors conclude that staff showed \"expertise and empathy in managing complex emergencies\" and that hands-on skills and experience remain central to good care. The abstract also sees room for technology to improve citizen awareness and training, support relatives during emergencies, give bystanders medically safe guidance and support digitalisation.",
+  "For wider context, a comment piece in the Journal of Paramedic Practice by Duncan McConnell, Paul Barnes and Cordia Chu of Griffith University was published online on 6 November 2025. It contains no new data. The authors say, citing earlier work, that 90% of health emergencies occur in lower- and middle-income countries and that the World Health Organization and World Bank attribute over half of preventable deaths there to lack of access to prehospital and other services. They describe a Franco-German style of EMS as very common across Asia, Africa and former Soviet states, and call a head-to-head comparison of EMS models unjustifiable because the literature conflicts. They also summarise their own earlier review of Mongolian research from 2018 to 2023, which found inconsistent and incomplete training protocols and gaps in legislation and governance.",
+  "A third source adds a caution on technology. A qualitative study by Mallon, Lippert and Pilot, published in October 2025, combined a scoping review of 16 articles, mostly from China, with nine expert interviews on AI in prehospital care in lower- and middle-income countries. Its interviewees stressed data quality as the main limit on AI, and one described dispatchers not following AI suggestions. I read only part of that paper verbatim."
+ ],
+ "matters": "For paramedics, EMTs, ambulance drivers and first responders anywhere, this is a reminder that frontline views are rarely collected in lower- and middle-income settings, and that crews in these systems often work with the same pressures around training, governance and technology that are debated elsewhere. It does not show what improves patient outcomes: it is 23 people in one city.",
+ "note": "Read: the abstract and metadata page for the India study on an aggregator (citedrive.com), which gave the title, DOI, authors, design, sample, setting, themes and conclusions but no journal title or exact date; the journal name and the 30 October 2026 date come from a 'cited by' entry on the Journal of Paramedic Practice page. The DOI link itself was blocked in this run, so I did not read the full paper, the affiliations, the findings in detail, the limitations or the funding. Read in full: the Journal of Paramedic Practice comment (volume 17, number 11, pp. 463 to 465, printed 2 November 2025, online 6 November 2025), which is commentary without original data and whose figures are the authors' citations of other work, not checked by me. Partly read: the Mallon, Lippert and Pilot qualitative study on PubMed Central (published 1 October 2025); the page was cut off in the middle of section 4.1 and the later discussion and limitations came from a machine summary which I have not relied on. The abstract of that paper gives data collection as June to October 2024 while its methods say June to August 2024; I did not resolve this. Not read: a related Frontiers scoping review (the page returned only binary data) and a further Emergency and Critical Care Medicine article, which was redirected and not opened. The three sources are not strongly independent of the topic: the Journal of Paramedic Practice piece does not study India, and no second source reported on the India study itself.",
+ "sources": [
+  {
+   "title": "A Study of Staff Experiences of Delivering Prehospital Emergency Services in India in the Context of the EMS Agenda 2050 Objectives (abstract page only)",
+   "publisher": "Citedrive listing, DOI 10.1155/emmi/4265123, 2026",
+   "url": "https://www.citedrive.com/en/discovery/a-study-of-staff-experiences-of-delivering-prehospital-emergency-services-in-india-in-the-context-of-the-ems-agenda-2050-objectives/"
+  },
+  {
+   "title": "Modernising prehospital emergency care in low-to middle-income countries",
+   "publisher": "Journal of Paramedic Practice, 6 November 2025",
+   "url": "https://www.magonlinelibrary.com/doi/10.12968/jpar.2025.0112"
+  },
+  {
+   "title": "Artificial intelligence in prehospital emergency care systems in low- and middle-income countries: cure or curiosity? (partly read)",
+   "publisher": "PubMed Central, 1 October 2025",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12521113/"
+  }
+ ],
+ "tags": [
+  "paramedics",
+  "prehospital",
+  "emergency medical services",
+  "EMTs",
+  "ambulance drivers",
+  "first responders",
+  "qualitative research",
+  "India",
+  "Asia",
+  "Mongolia",
+  "low- and middle-income countries",
+  "digital health",
+  "Global"
+ ]
+}
